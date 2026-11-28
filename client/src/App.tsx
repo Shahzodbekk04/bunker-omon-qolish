@@ -363,11 +363,26 @@ export function App() {
 
   return (
     <div
-      className={`bunker-grid-bg crt-scanlines flex flex-col ${
+      className={`bunker-grid-bg crt-scanlines relative flex flex-col ${
         isLockedSingleViewport ? 'h-dvh overflow-hidden' : 'min-h-dvh'
       }`}
     >
-      <TerminalHeader
+      {/* Persistent Underground Bunker Corridor Backdrop (from Intro Video) across all sections */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
+      >
+        <img
+          src="/images/bunker-corridor-bg.jpg"
+          alt=""
+          className="h-full w-full object-cover object-center opacity-45 brightness-95"
+          draggable={false}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#06080b]/65 via-[#06080b]/40 to-[#06080b]/78" />
+      </div>
+
+      <div className="relative z-10 flex min-h-0 flex-1 flex-col">
+        <TerminalHeader
         gameState={gameState}
         connected={connected}
         muted={muted}
@@ -503,6 +518,7 @@ export function App() {
           onSparkDebate={() => getSocket().emit('spark_debate')}
         />
       )}
+      </div>
 
       <ReactionOverlay reactions={reactions} />
       {showGateCutscene && (

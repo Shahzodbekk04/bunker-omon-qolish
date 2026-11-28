@@ -1,10 +1,11 @@
-const CACHE_NAME = 'bunker-uz-v6';
+const CACHE_NAME = 'bunker-uz-v7';
 const SHELL_ASSETS = [
   '/',
   '/manifest.json',
   '/icons/icon.svg',
   '/icons/icon-192.png',
   '/images/bunker-vault.jpg',
+  '/images/bunker-corridor-bg.jpg',
 ];
 
 self.addEventListener('install', (event) => {
