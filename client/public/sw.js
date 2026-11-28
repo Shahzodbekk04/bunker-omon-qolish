@@ -1,5 +1,11 @@
-const CACHE_NAME = 'bunker-uz-v2';
-const SHELL_ASSETS = ['/', '/manifest.json', '/icons/icon.svg', '/icons/icon-192.png'];
+const CACHE_NAME = 'bunker-uz-v3';
+const SHELL_ASSETS = [
+  '/',
+  '/manifest.json',
+  '/icons/icon.svg',
+  '/icons/icon-192.png',
+  '/images/bunker-vault.jpg',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

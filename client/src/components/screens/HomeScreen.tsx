@@ -17,6 +17,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { narratorPlayer } from '../../utils/narratorPlayer';
+import { BunkerHeroVisual } from '../common/BunkerHeroVisual';
 
 interface HomeScreenProps {
   initialName: string;
@@ -83,8 +84,8 @@ export function HomeScreen({
         className="terminal-panel bunker-rivets relative overflow-hidden rounded-2xl p-5 sm:p-8"
       >
         <div className="hazard-stripes absolute inset-x-0 top-0 h-2.5" />
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
+        <div className="grid items-center gap-5 lg:grid-cols-12 lg:gap-7">
+          <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/45 bg-amber-500/12 px-3 py-1 font-mono text-xs font-bold text-amber-300 shadow-inner">
               <Radiation className="h-3.5 w-3.5 animate-spin [animation-duration:12s]" />
               BUNKER-01 // OMON QOLISH PROTOKOLI
@@ -95,25 +96,29 @@ export function HomeScreen({
                 Omon Qolish
               </span>
             </h1>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-slate-300">
               Global halokat boshlandi. Bunkerdagi joylar esa o&apos;yinchilarning yarmigagina yetadi!
               O&apos;z foydangizni isbotlang, raqiblarning zaif tomonini fosh qiling va omon qoling.
             </p>
+
+            <div className="mt-4 flex flex-wrap gap-2 text-xs text-slate-300">
+              <div className="vault-steel-plate inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5">
+                <Users className="h-3.5 w-3.5 text-amber-400" />
+                <span>4–12 o&apos;yinchi</span>
+              </div>
+              <div className="vault-steel-plate inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5">
+                <Radio className="h-3.5 w-3.5 text-emerald-400" />
+                <span>O&apos;zbekcha Boshlovchi</span>
+              </div>
+              <div className="vault-steel-plate inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5">
+                <Smartphone className="h-3.5 w-3.5 text-cyan-400" />
+                <span>PC va Telefon (PWA)</span>
+              </div>
+            </div>
           </div>
 
-          <div className="flex shrink-0 flex-col gap-2 text-xs text-slate-300">
-            <div className="vault-steel-plate flex items-center gap-2 rounded-xl px-3 py-2">
-              <Users className="h-4 w-4 text-amber-400" />
-              <span>4–12 o&apos;yinchi (Do&apos;stlar + AI Botlar)</span>
-            </div>
-            <div className="vault-steel-plate flex items-center gap-2 rounded-xl px-3 py-2">
-              <Radio className="h-4 w-4 text-emerald-400" />
-              <span>Jonli O&apos;zbekcha Ovozli Boshlovchi</span>
-            </div>
-            <div className="vault-steel-plate flex items-center gap-2 rounded-xl px-3 py-2">
-              <Smartphone className="h-4 w-4 text-cyan-400" />
-              <span>Kompyuter va Telefonda (PWA)</span>
-            </div>
+          <div className="perspective-1000 lg:col-span-6">
+            <BunkerHeroVisual />
           </div>
         </div>
 
