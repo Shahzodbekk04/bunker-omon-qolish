@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bunker-uz-v4';
+const CACHE_NAME = 'bunker-uz-v5';
 const SHELL_ASSETS = [
   '/',
   '/manifest.json',
@@ -27,8 +27,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (
     event.request.method !== 'GET' ||
+    event.request.headers.has('range') ||
     url.pathname.startsWith('/api') ||
-    url.pathname.startsWith('/socket.io')
+    url.pathname.startsWith('/socket.io') ||
+    url.pathname.startsWith('/videos')
   ) {
     return;
   }
@@ -37,7 +39,7 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((res) => {
-        if (res.ok && url.origin === self.location.origin) {
+        if (res.status === 200 && url.origin === self.location.origin) {
           const clone = res.clone();
           const cacheKey = event.request.mode === 'navigate' ? '/' : event.request;
           caches.open(CACHE_NAME).then((cache) => cache.put(cacheKey, clone));
