@@ -27,6 +27,7 @@ class BunkerThemeMusicPlayer {
 
   private isHomeScreen = true;
   private inCutscene = false;
+  private hasSyncedOnce = false;
   private aiBusy = false;
   private tabHidden = false;
 
@@ -158,11 +159,27 @@ class BunkerThemeMusicPlayer {
       }
     };
 
-    window.addEventListener('pointerdown', handleGesture, { passive: true });
-    window.addEventListener('keydown', handleGesture, { passive: true });
+    window.addEventListener('pointerdown', handleGesture, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener('touchstart', handleGesture, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener('click', handleGesture, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener('keydown', handleGesture, {
+      capture: true,
+      passive: true,
+    });
     this.detachFn = () => {
-      window.removeEventListener('pointerdown', handleGesture);
-      window.removeEventListener('keydown', handleGesture);
+      window.removeEventListener('pointerdown', handleGesture, { capture: true });
+      window.removeEventListener('touchstart', handleGesture, { capture: true });
+      window.removeEventListener('click', handleGesture, { capture: true });
+      window.removeEventListener('keydown', handleGesture, { capture: true });
     };
   }
 
@@ -220,9 +237,12 @@ class BunkerThemeMusicPlayer {
 
   public setContext(ctx: { isHomeScreen: boolean; inCutscene: boolean }): void {
     const changed =
-      this.isHomeScreen !== ctx.isHomeScreen || this.inCutscene !== ctx.inCutscene;
+      !this.hasSyncedOnce ||
+      this.isHomeScreen !== ctx.isHomeScreen ||
+      this.inCutscene !== ctx.inCutscene;
     if (!changed) return;
 
+    this.hasSyncedOnce = true;
     this.isHomeScreen = ctx.isHomeScreen;
     this.inCutscene = ctx.inCutscene;
     this.clearResumeTimer();
