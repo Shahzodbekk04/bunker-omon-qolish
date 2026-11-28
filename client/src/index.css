@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: #06080b;
+    color: #e2e8f0;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Subterranean Bunker Steel Background */
+.bunker-grid-bg {
+  background-color: #06080b;
+  background-image:
+    radial-gradient(ellipse at 50% -10%, rgba(245, 158, 11, 0.14), transparent 52%),
+    radial-gradient(circle at 10% 90%, rgba(16, 185, 129, 0.08), transparent 45%),
+    radial-gradient(circle at 90% 90%, rgba(239, 68, 68, 0.06), transparent 42%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+}
+
+.crt-scanlines::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.012) 0px,
+    rgba(255, 255, 255, 0.012) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.35;
+}
+
+.hazard-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(245, 158, 11, 0.28),
+    rgba(245, 158, 11, 0.28) 10px,
+    rgba(8, 10, 14, 0.9) 10px,
+    rgba(8, 10, 14, 0.9) 20px
+  );
+}
+
+.hazard-stripes-red {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(239, 68, 68, 0.32),
+    rgba(239, 68, 68, 0.32) 10px,
+    rgba(8, 10, 14, 0.92) 10px,
+    rgba(8, 10, 14, 0.92) 20px
+  );
+}
+
+/* Armored Vault Console Panel with metallic bevel */
+.terminal-panel {
+  background: linear-gradient(168deg, rgba(24, 31, 43, 0.97), rgba(10, 13, 19, 0.98));
+  border: 1.5px solid rgba(245, 158, 11, 0.3);
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 28px rgba(0, 0, 0, 0.5);
+}
+
+.vault-steel-plate {
+  background: linear-gradient(180deg, rgba(29, 37, 51, 0.94), rgba(12, 16, 23, 0.97));
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.vault-well {
+  background: linear-gradient(180deg, rgba(5, 7, 11, 0.9), rgba(10, 14, 20, 0.88));
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.8);
+}
+
+.bunker-spotlight-glow {
+  background: radial-gradient(circle at 50% 45%, rgba(245, 158, 11, 0.12), transparent 68%);
+}
+
+/* Corner rivet indicators for industrial vault look */
+.bunker-rivets {
+  position: relative;
+}
+
+.bunker-rivets::before,
+.bunker-rivets::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #94a3b8, #334155);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.bunker-rivets::before {
+  left: 10px;
+}
+
+.bunker-rivets::after {
+  right: 10px;
+}
+
+/* 3D card perspective utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Custom thin dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(12, 16, 22, 0.75);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.38);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.65);
+}

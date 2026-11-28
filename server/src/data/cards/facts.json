@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fct_repair_elec",
+    "category": "fakt",
+    "title": "Elektr jihozlarini ta'mirlay oladi",
+    "description": "Yoshligidan televizor, generator va platalarni ochib tuzatib kelgan.",
+    "impactScore": 4,
+    "tags": ["energy", "engineering"]
+  },
+  {
+    "id": "fct_army_service",
+    "category": "fakt",
+    "title": "Armiyada xizmat qilgan (Razvedka)",
+    "description": "Temir intizomga ega, qurol bilan muomala qilishni va qo'riqlashni biladi.",
+    "impactScore": 4,
+    "tags": ["defense", "leadership"]
+  },
+  {
+    "id": "fct_murder_prison",
+    "category": "fakt",
+    "title": "Qotillikda ayblanib qamalgan",
+    "description": "Ilgari og'ir jinoyat bo'yicha 7 yil o'tirib chiqqan. Jamoa unga qanchalik ishona oladi?",
+    "impactScore": -4,
+    "tags": ["hazard", "defense"]
+  },
+  {
+    "id": "fct_tashkent_tunnels",
+    "category": "fakt",
+    "title": "Toshkentdagi yerosti tunnellarni biladi",
+    "description": "Metro va eski maxfiy bunkerlarni bog'lovchi yerosti yo'laklaridan xabardor. Sirtga xavfsiz chiqish yo'lini topadi!",
+    "impactScore": 4,
+    "tags": ["stealth", "engineering"]
+  },
+  {
+    "id": "fct_balcony_veg",
+    "category": "fakt",
+    "title": "Balkonda sabzavot yetishtira oladi",
+    "description": "2 kvadrat metr joyda ham pomidor, bulg'ori va ko'kat undira oladigan amaliy tajribaga ega.",
+    "impactScore": 3,
+    "tags": ["food"]
+  },
+  {
+    "id": "fct_lip_reading",
+    "category": "fakt",
+    "title": "Labdan o'qiy oladi",
+    "description": "Shovqin ichida yoki uzoqdan pichirlashayotganlarni ham tushunib oladi.",
+    "impactScore": 2,
+    "tags": ["communication", "stealth"]
+  },
+  {
+    "id": "fct_unmarried",
+    "category": "fakt",
+    "title": "Hali oila qurmagan (Bunkerda baxtini izlayapti)",
+    "description": "Tashqarida hech kimi qolmagani uchun bor e'tiborini faqat bunker hayotiga qaratadi.",
+    "impactScore": 1,
+    "tags": ["reproduction"]
+  },
+  {
+    "id": "fct_great_leader",
+    "category": "fakt",
+    "title": "Ajoyib liderlik qobiliyatiga ega",
+    "description": "Inqiroz paytida odamlarni birlashtira oladi, adolatli qaror chiqaradi va vahimani yo'qotadi.",
+    "impactScore": 4,
+    "tags": ["leadership", "morale"]
+  },
+  {
+    "id": "fct_thief_habit",
+    "category": "fakt",
+    "title": "Kleptomaniya (Yashirincha narsa o'marish odati)",
+    "description": "O'zini tiya olmaydi — boshqalarning shaxsiy zaxirasidan mayda narsalarni olib qo'yishi mumkin.",
+    "impactScore": -4,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_speak_5_lang",
+    "category": "fakt",
+    "title": "5 ta xorijiy tilni biladi",
+    "description": "Radio orqali boshqa davlatlardagi bunkerlardan kelayotgan signallarni tarjima qila oladi.",
+    "impactScore": 2,
+    "tags": ["communication", "science"]
+  },
+  {
+    "id": "fct_fire_fear",
+    "category": "fakt",
+    "title": "Olovdan vahimali darajada qo'rqadi",
+    "description": "Bunkerda kichkina uchqun ko'rsa ham qo'l-oyog'i qaltirab qochib ketadi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_blood_fear",
+    "category": "fakt",
+    "title": "Qon ko'rsa hushidan ketadi",
+    "description": "Yaradorlarga yordam berish o'rniga o'zini ham hushiga keltirishga to'g'ri keladi.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_can_swim_dive",
+    "category": "fakt",
+    "title": "Professional g'avvos (Suv osti suzuvchisi)",
+    "description": "Suv bosgan quvurlar va shlyuzlarni suv ostida ham bemalol ta'mirlay oladi.",
+    "impactScore": 3,
+    "tags": ["water", "engineering"]
+  },
+  {
+    "id": "fct_hoarder_secret",
+    "category": "fakt",
+    "title": "Oshxona kalitining nusxasiga ega",
+    "description": "Bunker ombori qurilishida qatnashgani uchun barcha yashirin eshik kodlarini biladi!",
+    "impactScore": 3,
+    "tags": ["stealth", "leadership"]
+  },
+  {
+    "id": "fct_memory_genius",
+    "category": "fakt",
+    "title": "Fotografik xotiraga ega",
+    "description": "O'qigan barcha dori retseptlari, xaritalar va texnik chizmalarni yoddan eslab qoladi.",
+    "impactScore": 3,
+    "tags": ["science", "medical"]
+  },
+  {
+    "id": "fct_gossip",
+    "category": "fakt",
+    "title": "Sir saqlay olmaydi va ig'vogar",
+    "description": "Ikki kishining orasini bir zumda buzib, bunkerni ikki guruhga bo'lib qo'yishi mumkin.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_fast_eat",
+    "category": "fakt",
+    "title": "Juda oz ovqat bilan kifoyalanadi",
+    "description": "Moddalar almashinuvi sekin — oddiy odamning yarmi barobarida oziq-ovqat iste'mol qiladi.",
+    "impactScore": 3,
+    "tags": ["food"]
+  },
+  {
+    "id": "fct_glutton",
+    "category": "fakt",
+    "title": "Tunda muzlatgichni bo'shatish odati bor",
+    "description": "Stress paytida yashirincha ikki kishilik ratsionni yeb qo'yadi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_morse_code",
+    "category": "fakt",
+    "title": "Morze alifbosi va signal tizimini biladi",
+    "description": "Hatto oddiy truba taqillatish orqali ham sirtdagi qutqaruvchilar bilan aloqa o'rnata oladi.",
+    "impactScore": 3,
+    "tags": ["communication"]
+  },
+  {
+    "id": "fct_survival_club",
+    "category": "fakt",
+    "title": "3 yil \"Apokalipsisga tayyorgarlik\" klubiga qatnagan",
+    "description": "Suv filtrlash, filtr niqob yasash va inqirozda omon qolish bo'yicha amaliy bilimlarga ega.",
+    "impactScore": 4,
+    "tags": ["water", "food", "engineering"]
+  },
+  {
+    "id": "fct_bribe_past",
+    "category": "fakt",
+    "title": "Bunkerga pora berib kirgan",
+    "description": "Aslida uning o'rniga haqiqiy olim kirishi kerak edi! Bu sir ochilsa hamma g'azablanadi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_cold_tolerant",
+    "category": "fakt",
+    "title": "Qishda ham muzdek suvda cho'miladi (Morj)",
+    "description": "Sovuqqa g'ayritabiiy darajada chidamli. Isitish o'chsa ham shamollamaydi.",
+    "impactScore": 3,
+    "tags": ["energy", "defense"]
+  },
+  {
+    "id": "fct_welding_cert",
+    "category": "fakt",
+    "title": "Metallar va payvandlash sertifikatiga ega",
+    "description": "Asosiy kasbi boshqa bo'lsa-da, yoshligida zavodda payvandchi bo'lib ishlagan.",
+    "impactScore": 4,
+    "tags": ["engineering"]
+  },
+  {
+    "id": "fct_calm_mediator",
+    "category": "fakt",
+    "title": "Har qanday janjalni choy ustida yarashtira oladi",
+    "description": "Diplomatik fe'l-atvorga ega, odamlarni murosaga keltirishda tengsiz.",
+    "impactScore": 3,
+    "tags": ["morale", "leadership"]
+  },
+  {
+    "id": "fct_traitor_rumor",
+    "category": "fakt",
+    "title": "Raqib bunkerga ma'lumot uzatganlikda gumon qilingan",
+    "description": "Telefonida sirli koordinatalar bor. Maqsadi noma'lum.",
+    "impactScore": -3,
+    "tags": ["hazard", "stealth"]
+  },
+  {
+    "id": "fct_botany_grandma",
+    "category": "fakt",
+    "title": "Buvasi mashhur botanik bo'lgan (Qo'lyozmalari bor)",
+    "description": "Qaysi yovvoyi o't dori, qaysinisi zahar ekanligini aniq biladi.",
+    "impactScore": 3,
+    "tags": ["medical", "food"]
+  },
+  {
+    "id": "fct_sleepwalker",
+    "category": "fakt",
+    "title": "Lunatik (Uxlayotganda yurib ketadi)",
+    "description": "Kechasi uyqusida bunker shlyuzini ochib yuborish xavfi bor!",
+    "impactScore": -4,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "fct_vet_aid",
+    "category": "fakt",
+    "title": "Qishloqda o'sgan (Hamma xo'jalik ishini biladi)",
+    "description": "Tandir qurish, hayvon so'yish, quduq qazish va yer chopishdan qo'rqmaydi.",
+    "impactScore": 4,
+    "tags": ["food", "water", "engineering"]
+  },
+  {
+    "id": "fct_solar_diy",
+    "category": "fakt",
+    "title": "Eski akkumulyatorlarni tiklash usulini biladi",
+    "description": "O'lgan mashina akkumulyatorlariga qayta jon kiritib, bunkerga yorug'lik bera oladi.",
+    "impactScore": 4,
+    "tags": ["energy"]
+  },
+  {
+    "id": "fct_heavy_sleeper",
+    "category": "fakt",
+    "title": "Sirena chalinganda ham uyg'onmaydi",
+    "description": "Uxlab qolsa, navbatchilikni o'tkazib yuborishi aniq.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  }
+]

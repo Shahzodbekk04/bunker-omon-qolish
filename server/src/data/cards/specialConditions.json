@@ -1,0 +1,178 @@
+[
+  {
+    "id": "spc_swap_health",
+    "category": "maxsus",
+    "title": "Tibbiy almashtiruv",
+    "description": "Istalgan tirik o'yinchi bilan ochilgan Sog'liq kartangizni almashtiring!",
+    "impactScore": 4,
+    "tags": ["medical"],
+    "specialEffectId": "swap_health_any",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_with_revealed_health"
+  },
+  {
+    "id": "spc_shuffle_health",
+    "category": "maxsus",
+    "title": "Genetik bo'ron",
+    "description": "Barcha o'yinchilarning ochilgan Sog'liq kartalarini yig'ib, aralashtirib qayta tarqating!",
+    "impactScore": 3,
+    "tags": ["medical", "science"],
+    "specialEffectId": "shuffle_all_health",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_swap_baggage",
+    "category": "maxsus",
+    "title": "Yuk tekshiruvi",
+    "description": "Istalgan tirik o'yinchi bilan Bagaj kartangizni darhol almashtiring (ochilgan yoki yopiq bo'lsa ham).",
+    "impactScore": 3,
+    "tags": ["stealth"],
+    "specialEffectId": "swap_baggage_any",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_other_player"
+  },
+  {
+    "id": "spc_cancel_vote",
+    "category": "maxsus",
+    "title": "Qayta ovoz berish!",
+    "description": "Ovoz berish natijasini bekor qilib, barcha ovozlarni tozalang va qayta ovoz berish e'lon qiling!",
+    "impactScore": 5,
+    "tags": ["leadership"],
+    "specialEffectId": "cancel_vote_revote",
+    "specialUsageTiming": "voting_or_last_words",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_draw_two_facts",
+    "category": "maxsus",
+    "title": "Arxiv hujjatlari",
+    "description": "Zaxiradan 2 ta yangi Shaxsiy Fakt kartasini oling: birini o'zingizga olib qoling, ikkinchisini istalgan o'yinchiga bering!",
+    "impactScore": 4,
+    "tags": ["science", "communication"],
+    "specialEffectId": "draw_two_facts",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "draw_two_facts_choice"
+  },
+  {
+    "id": "spc_revenge_health",
+    "category": "maxsus",
+    "title": "So'nggi qasos!",
+    "description": "Haydalish arafasida o'zingizga qarshi ovoz bergan o'yinchiga o'z Sog'liq kartangizni o'tkazib keting!",
+    "impactScore": 3,
+    "tags": ["hazard"],
+    "specialEffectId": "revenge_transfer_health",
+    "specialUsageTiming": "last_words_only",
+    "specialRequiresTarget": "voter_against_me"
+  },
+  {
+    "id": "spc_reroll_prof",
+    "category": "maxsus",
+    "title": "Diplom bekor qilindi",
+    "description": "Istalgan o'yinchining (yoki o'zingizning) Kasb kartasini zaxiradan tasodifiy yangi kasbga almashtiring!",
+    "impactScore": 4,
+    "tags": ["leadership"],
+    "specialEffectId": "reroll_profession_any",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_player"
+  },
+  {
+    "id": "spc_double_vote",
+    "category": "maxsus",
+    "title": "Ikki karra ovoz huquqi",
+    "description": "Ushbu raunddagi ovoz berishda sizning ovozingiz 2 ta ovoz sifatida hisoblanadi!",
+    "impactScore": 4,
+    "tags": ["leadership"],
+    "specialEffectId": "double_vote",
+    "specialUsageTiming": "before_vote_end",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_force_reveal",
+    "category": "maxsus",
+    "title": "Bunker skaneri",
+    "description": "Istalgan o'yinchining 1 ta yopiq kartasini hamma ko'rishi uchun majburan ochtiring!",
+    "impactScore": 4,
+    "tags": ["science", "stealth"],
+    "specialEffectId": "force_reveal_card",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_hidden_category"
+  },
+  {
+    "id": "spc_immunity",
+    "category": "maxsus",
+    "title": "Bunker immuniteti",
+    "description": "Sizga qarshi berilgan barcha ovozlarni ushbu raundda to'liq bloklang! Haydalishdan ham qutqaradi.",
+    "impactScore": 5,
+    "tags": ["defense"],
+    "specialEffectId": "immunity_shield",
+    "specialUsageTiming": "voting_or_last_words",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_vaccine",
+    "category": "maxsus",
+    "title": "Sirli vaksina",
+    "description": "O'zingizning Sog'liq kartangizni butunlay davolab, \"Soppa-sog'\" holatiga o'zgartiring!",
+    "impactScore": 5,
+    "tags": ["medical"],
+    "specialEffectId": "cure_self_health",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_confiscate_bag",
+    "category": "maxsus",
+    "title": "Musodara orderi",
+    "description": "Istalgan o'yinchining Bagaj kartasini tortib oling — uning o'rniga bo'sh cho'ntak qoladi!",
+    "impactScore": 4,
+    "tags": ["defense", "stealth"],
+    "specialEffectId": "steal_baggage_keep",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_other_player"
+  },
+  {
+    "id": "spc_neutralize_threat",
+    "category": "maxsus",
+    "title": "Favqulodda muhandislik",
+    "description": "Joriy raundda ochilgan Tahdid (Ugroza) kartasini zudlik bilan zararsizlantiring!",
+    "impactScore": 4,
+    "tags": ["engineering"],
+    "specialEffectId": "neutralize_threat",
+    "specialUsageTiming": "round2_plus",
+    "specialRequiresTarget": "none"
+  },
+  {
+    "id": "spc_swap_bio",
+    "category": "maxsus",
+    "title": "Yoshartirish kapsulasi",
+    "description": "Istalgan o'yinchining ochilgan Biologiya kartasini o'zingizniki bilan almashtiring!",
+    "impactScore": 4,
+    "tags": ["reproduction", "science"],
+    "specialEffectId": "swap_biology_any",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_with_revealed_biology"
+  },
+  {
+    "id": "spc_swap_hobby",
+    "category": "maxsus",
+    "title": "Qiziqish almashinuvi",
+    "description": "Istalgan o'yinchi bilan Xobbi kartangizni almashtiring!",
+    "impactScore": 2,
+    "tags": ["morale"],
+    "specialEffectId": "swap_hobby_any",
+    "specialUsageTiming": "any_active",
+    "specialRequiresTarget": "alive_other_player"
+  },
+  {
+    "id": "spc_silence_voter",
+    "category": "maxsus",
+    "title": "Mikrofonni uzish",
+    "description": "Tanlangan o'yinchining ushbu raunddagi ovoz berish huquqini bekor qiling (ovoz bera olmaydi)!",
+    "impactScore": 4,
+    "tags": ["leadership", "stealth"],
+    "specialEffectId": "silence_voter",
+    "specialUsageTiming": "before_vote_end",
+    "specialRequiresTarget": "alive_other_player"
+  }
+]

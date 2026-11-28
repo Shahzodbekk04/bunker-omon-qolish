@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hob_hydroponics",
+    "category": "xobbi",
+    "title": "Gidroponika (Tuproqsiz o'simlik yetishtirish)",
+    "description": "Bo'sh vaqtida plastmassa quvurlarda qulupnay va ko'kat o'stirishga qiziqadi. Bunker uchun xazina!",
+    "impactScore": 5,
+    "tags": ["food", "science"]
+  },
+  {
+    "id": "hob_ham_radio",
+    "category": "xobbi",
+    "title": "Radio aloqa havaskori",
+    "description": "Oddiy sim va eski magnitofondan ham uzoq masofali qabul qilgich yasay oladi.",
+    "impactScore": 4,
+    "tags": ["communication", "engineering"]
+  },
+  {
+    "id": "hob_hunting_fishing",
+    "category": "xobbi",
+    "title": "Ovchilik va baliq ovi",
+    "description": "Tuzoq qo'yish, o'q otish va toza suv manbaini topish bo'yicha katta tajribaga ega.",
+    "impactScore": 4,
+    "tags": ["food", "defense", "water"]
+  },
+  {
+    "id": "hob_wedding_mc",
+    "category": "xobbi",
+    "title": "To'ylarda boshlovchilik va she'rxonlik",
+    "description": "\"Assalomu alaykum aziz mehmonlar!\" deb gap boshlasa hech kim to'xtata olmaydi. Kayfiyatni ko'taradi yoki asabni eydi.",
+    "impactScore": 0,
+    "tags": ["morale", "communication"]
+  },
+  {
+    "id": "hob_turkish_series",
+    "category": "xobbi",
+    "title": "Turkcha seriallarni tahlil qilish",
+    "description": "Har bir bunkerdagi suhbatdan fitna va sevgi uchburchagi qidiradi. Strategik foydasi kam, lekin g'iybatda tengsiz!",
+    "impactScore": -2,
+    "tags": ["morale"]
+  },
+  {
+    "id": "hob_ufology",
+    "category": "xobbi",
+    "title": "Ufologiya va mistika",
+    "description": "O'zga sayyoraliklar bilan bog'liq hamma nazariyalarni yoddan biladi. Ba'zida foydali fakt aytib qoladi, lekin ko'pincha vahima soladi.",
+    "impactScore": -1,
+    "tags": ["science", "hazard"]
+  },
+  {
+    "id": "hob_pyrotechnics",
+    "category": "xobbi",
+    "title": "Pirotexnika va portlovchi moddalar",
+    "description": "Qo'lbola tutun shashkasi va signal raketasi yasaydi. Himoyada zo'r, ammo bunkerni portlatib yubormasligi kerak!",
+    "impactScore": 2,
+    "tags": ["defense", "hazard"]
+  },
+  {
+    "id": "hob_cooking",
+    "category": "xobbi",
+    "title": "Pazandachilik va zaxira tayyorlash",
+    "description": "Kam mahsulotdan to'yimli taom qilish va sabzavotlarni tuzlab uzoq saqlash ustasi.",
+    "impactScore": 4,
+    "tags": ["food", "morale"]
+  },
+  {
+    "id": "hob_first_aid",
+    "category": "xobbi",
+    "title": "Birinchi yordam va Qizil Yarim Oy kurslari",
+    "description": "Asosiy kasbi boshqa bo'lsa ham, qon to'xtatish, sun'iy nafas va bog'lam qo'yishni mukammal biladi.",
+    "impactScore": 4,
+    "tags": ["medical"]
+  },
+  {
+    "id": "hob_electronics_diy",
+    "category": "xobbi",
+    "title": "Arduino va elektronika payvandlash",
+    "description": "Buzilgan lampa, datchik va akkumulyatorlarni yig'ib qayta jonlantira oladi.",
+    "impactScore": 4,
+    "tags": ["energy", "engineering"]
+  },
+  {
+    "id": "hob_martial_arts",
+    "category": "xobbi",
+    "title": "Qo'l jangi va sambo",
+    "description": "Qurolsiz ham xavfli hujumni qaytara oladi. Bunker xavfsizligi uchun yaxshi himoyachi.",
+    "impactScore": 3,
+    "tags": ["defense"]
+  },
+  {
+    "id": "hob_chess",
+    "category": "xobbi",
+    "title": "Shaxmat va boshqotirma o'yinlar",
+    "description": "Uzoq kechalarda odamlarning aqlini charxlab, stressni kamaytiradi.",
+    "impactScore": 2,
+    "tags": ["morale", "leadership"]
+  },
+  {
+    "id": "hob_mushroom",
+    "category": "xobbi",
+    "title": "Zamburug' yetishtirish (Veshinka)",
+    "description": "Quyoshsiz, nam yerto'lada ham oqsilga boy qo'ziqorin yetishtirish texnologiyasini biladi!",
+    "impactScore": 4,
+    "tags": ["food"]
+  },
+  {
+    "id": "hob_guitar",
+    "category": "xobbi",
+    "title": "Dutor va gitara chalish",
+    "description": "Chiroq o'chgan kechalarda jonli musiqa butun jamoaning tushkunligini tarqatib yuboradi.",
+    "impactScore": 2,
+    "tags": ["morale"]
+  },
+  {
+    "id": "hob_lockpicking",
+    "category": "xobbi",
+    "title": "Qulf ochish (Sport lockpicking)",
+    "description": "Kaliti yo'qolgan ombor va avariya eshiklarini buzmasdan ochish mahorati bor.",
+    "impactScore": 3,
+    "tags": ["stealth", "engineering"]
+  },
+  {
+    "id": "hob_gambling",
+    "category": "xobbi",
+    "title": "Qimor va karta o'yinlari",
+    "description": "Oziq-ovqat ratsionini ham tikib o'ynagisi keladi. Bunkerda janjal chiqarish ehtimoli yuqori.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hob_woodwork",
+    "category": "xobbi",
+    "title": "Duradgorlik va mebel yasash",
+    "description": "Qo'li chaqqon — ikki qavatli karavot, javon va tutqichlarni darrov yasab beradi.",
+    "impactScore": 3,
+    "tags": ["engineering"]
+  },
+  {
+    "id": "hob_yoga",
+    "category": "xobbi",
+    "title": "Nafas mashqlari va meditatsiya",
+    "description": "Kislorod kamayganda to'g'ri nafas olish va vahimani bosish texnikalarini hammaga o'rgatadi.",
+    "impactScore": 2,
+    "tags": ["morale", "medical"]
+  },
+  {
+    "id": "hob_beekeeper",
+    "category": "xobbi",
+    "title": "Asalarichilik",
+    "description": "Asal va mum olishni biladi, lekin bunker ichida ari boqish unchalik xavfsiz g'oya emas.",
+    "impactScore": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "hob_alchemy",
+    "category": "xobbi",
+    "title": "Uyda sovun va spirt tayyorlash",
+    "description": "Gigiyena va dezinfeksiya uchun sovun hamda antiseptik tayyorlashni biladi!",
+    "impactScore": 4,
+    "tags": ["medical", "science"]
+  },
+  {
+    "id": "hob_collect_trash",
+    "category": "xobbi",
+    "title": "Eski gazeta va qopqoqlarni yig'ish",
+    "description": "Bunkerning yarmini keraksiz qutilarga to'ldirib qo'yishi mumkin (\"balki kerak bo'lib qolar\").",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hob_speleology",
+    "category": "xobbi",
+    "title": "Speleologiya (G'orlarni o'rganish)",
+    "description": "Yer osti suv manbalarini topish, qorong'ida yo'l topish va arqon bilan tushish ustasi.",
+    "impactScore": 4,
+    "tags": ["water", "stealth", "engineering"]
+  },
+  {
+    "id": "hob_sewing",
+    "category": "xobbi",
+    "title": "To'qish va kiyim yamash",
+    "description": "Qishki paypoqlar, issiq kiyimlar va yirtilgan ryukzaklarni tikib beradi.",
+    "impactScore": 2,
+    "tags": ["morale"]
+  },
+  {
+    "id": "hob_parkour",
+    "category": "xobbi",
+    "title": "Parkur va to'siqlardan sakrash",
+    "description": "Vayronalar orasidan chaqqon harakatlanib kerakli narsalarni olib kela oladi.",
+    "impactScore": 2,
+    "tags": ["stealth", "defense"]
+  },
+  {
+    "id": "hob_standup",
+    "category": "xobbi",
+    "title": "Stend-ap komediya va parodiya",
+    "description": "Eng og'ir paytda ham odamlarni kuldirib, ruhiy tushkunlikdan qutqaradi.",
+    "impactScore": 2,
+    "tags": ["morale"]
+  },
+  {
+    "id": "hob_cyber_sec",
+    "category": "xobbi",
+    "title": "Etik xakerlik va shifrlash",
+    "description": "Bunkerning qulflangan elektron tizimlari yoki parollangan arxivlarini ochishga yordam beradi.",
+    "impactScore": 3,
+    "tags": ["science", "communication"]
+  },
+  {
+    "id": "hob_gardening",
+    "category": "xobbi",
+    "title": "Uyda limon va ko'kat parvarishi",
+    "description": "Vitamin C manbai! Har qanday tuproq va lampa ostida hosil olish sirlarini biladi.",
+    "impactScore": 3,
+    "tags": ["food", "medical"]
+  },
+  {
+    "id": "hob_astronomy",
+    "category": "xobbi",
+    "title": "Tungi osmon va ob-havoni bashorat qilish",
+    "description": "Sirtga chiqish uchun xavfsiz mavsum va radiatsiya bulutlari harakatini taxmin qila oladi.",
+    "impactScore": 1,
+    "tags": ["science"]
+  },
+  {
+    "id": "hob_archery",
+    "category": "xobbi",
+    "title": "Kamondan o'q otish",
+    "description": "O'q-dori tugasa ham yog'och va simdan o'q yasab nishonga aniq ura oladi.",
+    "impactScore": 3,
+    "tags": ["defense", "food"]
+  },
+  {
+    "id": "hob_makeup",
+    "category": "xobbi",
+    "title": "Vizaj va grimm san'ati",
+    "description": "Qiyomatdan keyin ham chiroyli ko'rinishni xohlaydi, ammo bunkerda bo'yoqdan foyda kam.",
+    "impactScore": -2,
+    "tags": []
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "BUNKER: Omon Qolish",
+  "short_name": "BUNKER",
+  "description": "Post-apokaliptik o'zbekcha onlayn stol o'yini — do'stlar va aqlli AI botlar bilan omon qoling!",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090b0e",
+  "theme_color": "#f59e0b",
+  "lang": "uz",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

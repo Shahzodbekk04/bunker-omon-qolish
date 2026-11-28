@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hlth_perfect_1",
+    "category": "sogliq",
+    "title": "Soppa-sog' (Ideaal salomatlik)",
+    "description": "Hech qanday surunkali kasallik yo'q, bosim 120/80, baquvvat organizm.",
+    "impactScore": 5,
+    "tags": ["reproduction", "defense"]
+  },
+  {
+    "id": "hlth_super_immune",
+    "category": "sogliq",
+    "title": "Ajoyib immunitet (Super-chidamlilik)",
+    "description": "Organizmingiz ko'p virus va shamollashlarga tabiiy qarshilik ko'rsata oladi. Olimlar uchun ham qiziq!",
+    "impactScore": 5,
+    "tags": ["medical", "science"]
+  },
+  {
+    "id": "hlth_hiv",
+    "category": "sogliq",
+    "title": "OIV (Immunitet tanqisligi virusi)",
+    "description": "Doimiy antiretrovirus dorilar bo'lmasa, oddiy infeksiya ham hayotga jiddiy xavf tug'diradi.",
+    "impactScore": -4,
+    "tags": ["hazard", "contagious"]
+  },
+  {
+    "id": "hlth_insomnia",
+    "category": "sogliq",
+    "title": "Surunkali uyqusizlik",
+    "description": "Kechalari uxlamaydi — bunker qo'riqlashga zo'r, ammo uchinchi oydan asabiy va diqqatsiz bo'lib qoladi.",
+    "impactScore": -1,
+    "tags": ["stealth"]
+  },
+  {
+    "id": "hlth_asthma",
+    "category": "sogliq",
+    "title": "Bronxial astma",
+    "description": "Chang, tutun yoki kislorod kamayganda nafas qisadi. Ingalyator tugasa, ahvol og'irlashadi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_diarrhea",
+    "category": "sogliq",
+    "title": "Surunkali ich ketishi (Oshqozon buzilishi)",
+    "description": "Bunkerning tor hojatxonasi va suv zaxirasi uchun chinakam bosh og'rig'i! Tez-tez suv va tuz talab qiladi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_nyctophobia",
+    "category": "sogliq",
+    "title": "Niktofobiya (Qorong'ulikdan qo'rqish)",
+    "description": "Chiroq o'chishi bilan vahimaga tushib baqiradi. Zaxira fonariksiz uxlay olmaydi.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_gigantism",
+    "category": "sogliq",
+    "title": "Gigantizm (Bo'yi 2.25 metr)",
+    "description": "Juda baquvvat, ammo bunker eshiklariga boshini urib oladi va ikki kishilik ovqat hamda joy talab qiladi.",
+    "impactScore": -1,
+    "tags": ["defense", "hazard"]
+  },
+  {
+    "id": "hlth_mute",
+    "category": "sogliq",
+    "title": "Soqovlik (Gapira olmaydi)",
+    "description": "Imo-ishora va yozuv orqali muloqot qiladi. Jimjitlikda yaxshi, lekin favqulodda ogohlantirish qiyin.",
+    "impactScore": -2,
+    "tags": ["stealth"]
+  },
+  {
+    "id": "hlth_chronic_cold",
+    "category": "sogliq",
+    "title": "Surunkali shamollash (Doimiy aksirish)",
+    "description": "Tinmay burni oqadi va yo'taladi. Yopiq xonada hamma uni yuqumli deb shubha qiladi.",
+    "impactScore": -2,
+    "tags": ["contagious"]
+  },
+  {
+    "id": "hlth_unstable",
+    "category": "sogliq",
+    "title": "Psixik beqarorlik (G'azab xurujlari)",
+    "description": "Arzimagan gapga portlab ketadi. Stress kuchaysa, o'z jamoasiga ham xavf tug'dirishi mumkin.",
+    "impactScore": -4,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_claustrophobia",
+    "category": "sogliq",
+    "title": "Klaustrofobiya (Tor joydan qo'rqish)",
+    "description": "2 yil yer ostidagi yopiq bunkerga qamalish uning uchun haqiqiy do'zax! Har kun vahima xuruji bo'lishi mumkin.",
+    "impactScore": -4,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_healthy_2",
+    "category": "sogliq",
+    "title": "Sog'lom (Faqat yengil miopiya)",
+    "description": "Ko'zoynak taqadi, ammo umumiy sog'lig'i juda yaxshi va mehnatga yaroqli.",
+    "impactScore": 3,
+    "tags": []
+  },
+  {
+    "id": "hlth_diabetes",
+    "category": "sogliq",
+    "title": "Qandli diabet (1-tur)",
+    "description": "Muntazam insulin va qat'iy parhez kerak. Bunkerda shirinlik va dori yetishmasa xavfli.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_snoring",
+    "category": "sogliq",
+    "title": "Traktordek qattiq xurrak otish",
+    "description": "Salomatligi yaxshi, lekin kechasi butun bunker devorlari titraydi — hamma uyqusizlikdan jinni bo'lishi mumkin.",
+    "impactScore": -1,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_radiation_res",
+    "category": "sogliq",
+    "title": "Radiatsiya va zaharga yuqori chidamlilik",
+    "description": "Noyob gen tufayli hujayralaringiz tiklanishi tez. Sirtga razvedkaga chiqish uchun eng ideal nomzod.",
+    "impactScore": 4,
+    "tags": ["science", "defense"]
+  },
+  {
+    "id": "hlth_tuberculosis",
+    "category": "sogliq",
+    "title": "Ochiq sil kasalligi (Tuberkulyoz)",
+    "description": "Juda yuqumli! Maxsus antibiotiklar va izolyatsiya bo'lmasa butun bunkerni zararlaydi.",
+    "impactScore": -5,
+    "tags": ["contagious", "hazard"]
+  },
+  {
+    "id": "hlth_flatfoot",
+    "category": "sogliq",
+    "title": "Yassitovonlik va yengil bel og'rig'i",
+    "description": "Uzoq piyoda yura olmaydi va og'ir yuk ko'tarishda qiynaladi, ammo aqliy ishga soppa-sog'.",
+    "impactScore": 0,
+    "tags": []
+  },
+  {
+    "id": "hlth_allergy_dust",
+    "category": "sogliq",
+    "title": "Chang va mog'orga kuchli allergiya",
+    "description": "Bunker havosi biroz ifloslansa darhol bo'g'ilib, ko'zlari qizaradi.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_blood_donor",
+    "category": "sogliq",
+    "title": "Universal donor (I-rezus manfiy) va sog'lom",
+    "description": "Hammaga qon bera oladi! Yaradorlarni qutqarishda bebahosiz va o'zingiz ham baquvvatsiz.",
+    "impactScore": 4,
+    "tags": ["medical"]
+  },
+  {
+    "id": "hlth_arthritis",
+    "category": "sogliq",
+    "title": "Bo'g'imlar revmatizmi",
+    "description": "Sovuq va nam bunkerlarga tiz cho'kishga qiynaladi, ammo qo'l ishi va boshqaruvni uddalaydi.",
+    "impactScore": -1,
+    "tags": []
+  },
+  {
+    "id": "hlth_colorblind",
+    "category": "sogliq",
+    "title": "Daltonizm (Ranglarni ajrata olmaslik)",
+    "description": "Qizil va yashil simlarni adashtirib yuborishi mumkin — bomba yoki elektr shitini bunga ishonib bo'lmaydi!",
+    "impactScore": -1,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_iron_nerves",
+    "category": "sogliq",
+    "title": "Temir asab va sovuqqonlik",
+    "description": "Sirenalar chalinsa ham yurak urishingiz 70 dan oshmaydi. Vahima sizga begona.",
+    "impactScore": 4,
+    "tags": ["leadership", "morale"]
+  },
+  {
+    "id": "hlth_deaf_partial",
+    "category": "sogliq",
+    "title": "Qisman karlik (Eshitish apparatisiz eshitmaydi)",
+    "description": "Batareyalar tugasa, faqat labdan o'qishga majbur. Ammo shovqinli generator yonida bemalol uxlaydi.",
+    "impactScore": -2,
+    "tags": []
+  },
+  {
+    "id": "hlth_heart_murmur",
+    "category": "sogliq",
+    "title": "Yurak aritmiyasi",
+    "description": "Kuchli jismoniy zo'riqish va qo'rquvda yuragi sanchib qoladi. Doimiy tinchlik kerak.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "hlth_vegan_stomach",
+    "category": "sogliq",
+    "title": "Laktoza va go'sht hazm qila olmaslik",
+    "description": "Bunkerda go'shtli konserva chiqsa yeya olmaydi, faqat o'simlik va don mahsulotlari kerak.",
+    "impactScore": -1,
+    "tags": []
+  },
+  {
+    "id": "hlth_eagle_eye",
+    "category": "sogliq",
+    "title": "Burgut ko'zi va tungi ko'rish qobiliyati",
+    "description": "Qorong'ida ham konturlarni aniq ko'rasiz. Soqchilik va ta'mirlashda beqiyos.",
+    "impactScore": 3,
+    "tags": ["stealth", "defense"]
+  },
+  {
+    "id": "hlth_scabies",
+    "category": "sogliq",
+    "title": "Yuqumli teri toshmasi (Qo'tir)",
+    "description": "Davolash mumkin, lekin dori bo'lmasa bir haftada butun bunker qashinishni boshlaydi!",
+    "impactScore": -3,
+    "tags": ["contagious"]
+  },
+  {
+    "id": "hlth_adrenaline_fit",
+    "category": "sogliq",
+    "title": "Marafonchi yuragi (Yuqori chidamlilik)",
+    "description": "Kam kislorod va ochlik sharoitida ham boshqalardan ikki barobar ko'proq ishlay olasiz.",
+    "impactScore": 4,
+    "tags": ["defense", "energy"]
+  },
+  {
+    "id": "hlth_migraine",
+    "category": "sogliq",
+    "title": "Tez-tez tutadigan kuchli migren",
+    "description": "Haftada ikki kun bosh og'rig'idan qorong'i burchakda yotishga majbur bo'ladi.",
+    "impactScore": -2,
+    "tags": []
+  }
+]

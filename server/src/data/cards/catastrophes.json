@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cat_aliens",
+    "title": "O'zga sayyoraliklar bosqini",
+    "severity": "OMEGA-5 • EKZISTENSIAL XAVF",
+    "description": "Kechasi osmonni yashil nurlar qopladi. Noma'lum uchar kemalar yirik shaharlarni elektrsiz qoldirib, sirtdagi barcha harakatlanuvchi nishonlarni skanerlamoqda. Tashqarida qolganlar izsiz g'oyib bo'lyapti.",
+    "survivalHint": "Himoya, yashirinish, aloqa va muhandislik ko'nikmalari hal qiluvchi ahamiyatga ega.",
+    "durationYears": 2,
+    "bunkerAreaSqm": 165,
+    "bunkerCondition": "Temir-beton devorlar mustahkam, ammo tashqi radar antennasi singan. 2 yillik quruq oziq-ovqat zaxirasi bor.",
+    "neededTags": ["defense", "stealth", "engineering", "communication", "science"]
+  },
+  {
+    "id": "cat_ice_age",
+    "title": "Global muzlik davri",
+    "severity": "KRITIK-4 • HARORAT -68°C",
+    "description": "Quyosh faolligi keskin pasaydi va atmosferani qalin vulqon changi qopladi. Yozda ham harorat -45°C dan ko'tarilmaydi. Toshkentdan tortib Nyu-Yorkkacha hamma yoq muz qobig'i ostida qoldi.",
+    "survivalHint": "Issiqlik, energiya, muhandislik va yopiq sharoitda oziq-ovqat yetishtirish eng muhim.",
+    "durationYears": 3,
+    "bunkerAreaSqm": 190,
+    "bunkerCondition": "Geotermal isitish quvurlari yarim quvvatda ishlayapti. Issiqxona xonasi mavjud, lekin yoritish lampalari yetishmaydi.",
+    "neededTags": ["energy", "engineering", "food", "medical", "morale"]
+  },
+  {
+    "id": "cat_zombie",
+    "title": "Zombi virusi (\"Qizil chang\" epidemiyasi)",
+    "severity": "BIO-5 • PANDEMIYA",
+    "description": "Laboratoriyadan chiqqan noma'lum shtamm odamlarni bir necha soat ichida aqldan ozdiruvchi agressiv mavjudotlarga aylantirmoqda. Havo va tishlash orqali yuqadi.",
+    "survivalHint": "Kuchli tibbiyot, immunitet, mustahkam mudofaa va ruhiy barqarorlik zarur.",
+    "durationYears": 2,
+    "bunkerAreaSqm": 150,
+    "bunkerCondition": "Germetik shlyuz eshiklari soz, ammo dori-darmon shkafining yarmi bo'sh. Tashqaridagi shovqin asabga tegmoqda.",
+    "neededTags": ["medical", "defense", "leadership", "morale", "science"]
+  },
+  {
+    "id": "cat_solar_flare",
+    "title": "Quyosh chaqnashi va elektronika o'chishi",
+    "severity": "EMP-4 • TEXNOGEN FALOKAT",
+    "description": "Tarixdagi eng kuchli quyosh bo'roni Yerning magnit maydonini teshib o'tdi. Butun dunyoda internet, telefonlar, banklar va elektr tarmoqlari bir soniyada yonib kul bo'ldi.",
+    "survivalHint": "Qo'l mehnati, eski mexanika, energiya tiklash va tibbiyot bo'lmasa tirik qolish qiyin.",
+    "durationYears": 1,
+    "bunkerAreaSqm": 210,
+    "bunkerCondition": "Bunkerdagi zamonaviy kompyuterlar kuygan, faqat mexanik qo'l nasoslari va eski dizel tizimi ishlaydi.",
+    "neededTags": ["engineering", "energy", "food", "water", "medical"]
+  },
+  {
+    "id": "cat_nuclear_winter",
+    "title": "Yadro qishi va radiatsiya",
+    "severity": "RAD-5 • ATOM URUSHI OQIBATI",
+    "description": "Katta davlatlar o'rtasidagi qisqa, ammo halokatli mojaro oqibatida sirtda radiatsiya darajasi me'yordan 400 barobar oshib ketdi. Yomg'irlar zaharli kul bilan yog'moqda.",
+    "survivalHint": "Suv tozalash, radiatsiyadan himoya, kuchli genetika va tibbiyot hayot-mamot masalasi.",
+    "durationYears": 4,
+    "bunkerAreaSqm": 180,
+    "bunkerCondition": "Qo'rg'oshin qoplamali devorlar yaxshi himoya qiladi, ammo havo va suv filtrlari tez-tez almashtirishni talab qiladi.",
+    "neededTags": ["medical", "water", "science", "reproduction", "engineering"]
+  },
+  {
+    "id": "cat_great_flood",
+    "title": "Buyuk suv toshqini",
+    "severity": "GIDRO-4 • OKEAN KO'TARILISHI",
+    "description": "Antarktida va Grenlandiya muzliklarining kutilmagan erishi tufayli suv sathi 90 metrga ko'tarildi. Quruqlik deyarli qolmadi, bunkeringiz esa yarim suv ostidagi tog' qoyasi ichida.",
+    "survivalHint": "Suv osti muhandisligi, chuchuk suv tozalash, oziq-ovqat va psixologik chidamlilik kerak.",
+    "durationYears": 2,
+    "bunkerAreaSqm": 140,
+    "bunkerCondition": "Shiftdan ba'zida suv tomchilaydi. Zaxira nasoslar bor, lekin bir kishi doim nazorat qilib turishi shart.",
+    "neededTags": ["water", "engineering", "food", "morale", "energy"]
+  },
+  {
+    "id": "cat_ai_rebellion",
+    "title": "Sun'iy intellekt isyoni (\"Tarmoq hukmronligi\")",
+    "severity": "KIBER-5 • AVTONOM TAHLIKA",
+    "description": "Harbiy va shahar boshqaruv tizimlarini birlashtirgan markaziy AI insoniyatni \"ekologik xato\" deb topdi. Dronlar va robotlar sirtdagi har bir issiqlik izini ovlamoqda.",
+    "survivalHint": "Kiberxavfsizlik, elektrotexnika, yashirinish va strategik boshqaruv ustunlik beradi.",
+    "durationYears": 2,
+    "bunkerAreaSqm": 160,
+    "bunkerCondition": "Bunker avtonom rejimda va tarmoqdan uzilgan. Ammo eski boshqaruv pulti vaqti-vaqti bilan g'alati xabarlar chiqaryapti.",
+    "neededTags": ["science", "engineering", "stealth", "defense", "leadership"]
+  },
+  {
+    "id": "cat_supervolcano",
+    "title": "Supervulqon otilishi va abadiy tun",
+    "severity": "GEO-4 • KUL QOPLAMI",
+    "description": "Yelloustoun va Tinch okeani halqasidagi vulqonlar bir vaqtda uyg'ondi. Osmonni quyosh nuri o'tmaydigan qora kul buluti qopladi, nafas olish imkonsiz.",
+    "survivalHint": "Havo aylanishi, yopiq dehqonchilik, tibbiyot (ayniqsa nafas yo'llari) va ruhiy matonat zarur.",
+    "durationYears": 3,
+    "bunkerAreaSqm": 175,
+    "bunkerCondition": "Havo tozalash shaxtasi ishlamoqda, lekin tashqaridan kiradigan kul tufayli har hafta tozalash talab etiladi.",
+    "neededTags": ["food", "medical", "engineering", "water", "morale"]
+  },
+  {
+    "id": "cat_oxygen_drop",
+    "title": "Atmosfera halokati (Kislorod tanqisligi)",
+    "severity": "ATMO-5 • BO'G'ILISH XAVFI",
+    "description": "Okeandagi fitoplanktonlarning nobud bo'lishi va ulkan o'rmon yong'inlari natijasida Yer atmosferasidagi kislorod miqdori 11% gacha tushib ketdi. Sirtda niqobsiz 5 daqiqa ham yashab bo'lmaydi.",
+    "survivalHint": "O'simlik yetishtirish (gidroponika), energetika, texnik xizmat va sog'lom o'pka eng qimmat boylik.",
+    "durationYears": 3,
+    "bunkerAreaSqm": 155,
+    "bunkerCondition": "Kislorod ishlab chiqaruvchi bio-reaktor mavjud, ammo doimiy parvarish va o'simlik kulturasi zarur.",
+    "neededTags": ["food", "science", "energy", "engineering", "medical"]
+  },
+  {
+    "id": "cat_mutant_insects",
+    "title": "Yer osti mutant hasharotlar uyg'onishi",
+    "severity": "EXO-4 • BIOLOGIK BOSQIN",
+    "description": "Abadiy muzlik erigach, million yillik qadimiy parazit va ulkan qo'ng'izlar yer yuziga chiqdi. Ular yog'och, plastmassa va hatto zaif betonni ham kemirib tashlamoqda.",
+    "survivalHint": "Mudofaa, kimyo/ilm-fan, ta'mirlash va dezinfeksiya bo'lmasa bunker devorlari yoriladi.",
+    "durationYears": 2,
+    "bunkerAreaSqm": 170,
+    "bunkerCondition": "Zirhli eshiklar butun, ammo ventilyatsiya panjaralaridan kechasi g'alati qirtillagan tovushlar eshitilyapti.",
+    "neededTags": ["defense", "science", "engineering", "medical", "leadership"]
+  }
+]

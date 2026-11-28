@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bag_incubator",
+    "category": "bagaj",
+    "title": "Inkubator va 24 ta urug'langan tuxum",
+    "description": "Elektr ulansa bir oyda tovuq fermasiga asos solinadi! Go'sht va tuxum manbai.",
+    "impactScore": 5,
+    "tags": ["food"]
+  },
+  {
+    "id": "bag_two_rams",
+    "category": "bagaj",
+    "title": "Ikkita semiz qo'chqor",
+    "description": "Bayramga olib ketayotgan ekan, oxirgi daqiqada bunkerga olib kirib ulgurgan! Go'sht bor, ammo xashak va suv ham yeydi.",
+    "impactScore": 2,
+    "tags": ["food", "hazard"]
+  },
+  {
+    "id": "bag_portable_power",
+    "category": "bagaj",
+    "title": "Ko'chma elektr stansiyasi (EcoFlow 2000W)",
+    "description": "To'la quvvatlangan portativ stansiya. Shoshilinch paytda tibbiy uskuna yoki nasosni ishlatadi.",
+    "impactScore": 5,
+    "tags": ["energy", "engineering"]
+  },
+  {
+    "id": "bag_paramedic_bag",
+    "category": "bagaj",
+    "title": "Feldsher sumkasi (To'liq tez yordam to'plami)",
+    "description": "Shpritslar, tikuv materiallari, adrenalin, turniket va og'riq qoldiruvchi dorilar.",
+    "impactScore": 5,
+    "tags": ["medical"]
+  },
+  {
+    "id": "bag_antibiotics",
+    "category": "bagaj",
+    "title": "Katta quti antibiotiklar va vitaminlar",
+    "description": "O'pka yallig'lanishi, infeksiya va qorin og'rig'iga qarshi yuzlab qadoq dori.",
+    "impactScore": 5,
+    "tags": ["medical"]
+  },
+  {
+    "id": "bag_board_games",
+    "category": "bagaj",
+    "title": "Stol o'yinlari to'plami (Mafiya, Monopoliya, Shaxmat)",
+    "description": "Oylarga cho'ziladigan zerikish va tushkunlikdan qutqaruvchi eng zo'r psixologik najot!",
+    "impactScore": 2,
+    "tags": ["morale"]
+  },
+  {
+    "id": "bag_nos_box",
+    "category": "bagaj",
+    "title": "Eski kumush nos qutisi (Nosvoy bilan)",
+    "description": "Bobo uchun qadrli meros, lekin bunkerning toza havo filtrlari va tartibi uchun unchalik foydali emas.",
+    "impactScore": -2,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "bag_tools_set",
+    "category": "bagaj",
+    "title": "Professional asboblar jamlanmasi (Makita + klyuchlar)",
+    "description": "Bolg'a, perforator, arra, kalitlar to'plami. Har qanday nosozlikni tuzatish uchun zarur.",
+    "impactScore": 5,
+    "tags": ["engineering", "defense"]
+  },
+  {
+    "id": "bag_water_filter",
+    "category": "bagaj",
+    "title": "Sanoat darajasidagi suv tozalagich filtr (5000L)",
+    "description": "Mikroblar, zang va radiatsion zarralarni ushlab qoluvchi kuchli ko'p bosqichli filtr.",
+    "impactScore": 5,
+    "tags": ["water"]
+  },
+  {
+    "id": "bag_samovar",
+    "category": "bagaj",
+    "title": "Mis samovar va 5 kg qora choy",
+    "description": "Har qanday vaziyatda issiq choy damlab hammani bir dasturxonga jamlaydi!",
+    "impactScore": 2,
+    "tags": ["morale", "water"]
+  },
+  {
+    "id": "bag_shotgun",
+    "category": "bagaj",
+    "title": "Ikki stvolli ov miltig'i va 40 ta patron",
+    "description": "Bunker eshigini buzmoqchi bo'lgan dushmanlarga qarshi jiddiy dalil.",
+    "impactScore": 4,
+    "tags": ["defense"]
+  },
+  {
+    "id": "bag_radiometer",
+    "category": "bagaj",
+    "title": "Harbiy dozimetr va gaz analizatori",
+    "description": "Havodagi radiatsiya va zaharli gaz miqdorini aniq o'lchaydi.",
+    "impactScore": 4,
+    "tags": ["science", "defense"]
+  },
+  {
+    "id": "bag_seeds_pack",
+    "category": "bagaj",
+    "title": "20 kg kartoshka urug'i va no'xat",
+    "description": "Ham yeyishga, ham ekishga yaroqli strategik zaxira.",
+    "impactScore": 4,
+    "tags": ["food"]
+  },
+  {
+    "id": "bag_empty_suitcase",
+    "category": "bagaj",
+    "title": "5 ta kostyum-shim solingan chamadon",
+    "description": "Shoshilganidan ish kiyimlarini olib kiribdi... Bunkerda galstuk taqish shart emas edi.",
+    "impactScore": -2,
+    "tags": []
+  },
+  {
+    "id": "bag_walkie_talkies",
+    "category": "bagaj",
+    "title": "4 ta uzoq masofali ratsiya to'plami",
+    "description": "10 km gacha ishlaydi. Razvedka va sektorlararo aloqa uchun zo'r.",
+    "impactScore": 3,
+    "tags": ["communication", "defense"]
+  },
+  {
+    "id": "bag_thermal_blankets",
+    "category": "bagaj",
+    "title": "10 ta arktik issiq uxlash qopi (Spalnik)",
+    "description": "Harorat -30°C ga tushsa ham tanani issiq saqlaydi.",
+    "impactScore": 4,
+    "tags": ["energy", "medical"]
+  },
+  {
+    "id": "bag_laptop_offline",
+    "category": "bagaj",
+    "title": "Oflayn ensiklopediya yuklangan noutbuk (Wikipedia + Tibbiyot)",
+    "description": "Internet o'chsa ham insoniyatning barcha ilmiy va muhandislik bilimlari ichida saqlangan!",
+    "impactScore": 4,
+    "tags": ["science", "medical", "engineering"]
+  },
+  {
+    "id": "bag_wedding_dress",
+    "category": "bagaj",
+    "title": "Qimmatbaho to'y ko'ylagi va taqinchoqlar",
+    "description": "Apokalipsisdan keyin tilla ham, brilliant ham bir burda noncha qadri yo'q.",
+    "impactScore": -3,
+    "tags": []
+  },
+  {
+    "id": "bag_gas_masks",
+    "category": "bagaj",
+    "title": "3 ta zamonaviy respirator va zahiraviy filtrlar",
+    "description": "Zaharli chang, mog'or va tutunga qarshi ishonchli nafas himoyasi.",
+    "impactScore": 4,
+    "tags": ["medical", "defense"]
+  },
+  {
+    "id": "bag_honey_jar",
+    "category": "bagaj",
+    "title": "15 litr toza tog' asali va sarimsoq",
+    "description": "Hech qachon aynimaydi! Tabiiy energiya va immunitet manbai.",
+    "impactScore": 3,
+    "tags": ["food", "medical"]
+  },
+  {
+    "id": "bag_fire_ext",
+    "category": "bagaj",
+    "title": "2 ta katta o't o'chirgich balon",
+    "description": "Bunker ichida yong'in chiqsa, kislorod tugamasidan darhol o'chirish imkonini beradi.",
+    "impactScore": 4,
+    "tags": ["defense", "engineering"]
+  },
+  {
+    "id": "bag_cat",
+    "category": "bagaj",
+    "title": "Mosh ismli aqlli mushuk va 10 kg yem",
+    "description": "Sichqon va kemiruvchilarni yo'q qiladi, ruhiyatni ko'taradi — lekin biroz suv va ovqat talab qiladi.",
+    "impactScore": 2,
+    "tags": ["morale", "food"]
+  },
+  {
+    "id": "bag_solar_charger",
+    "category": "bagaj",
+    "title": "Dinamoli qo'l generatori va LED projektorlar",
+    "description": "Qo'l bilan aylantirib akkumulyator quvvatlaydi — qorong'ulikda najot!",
+    "impactScore": 4,
+    "tags": ["energy"]
+  },
+  {
+    "id": "bag_alcohol_box",
+    "category": "bagaj",
+    "title": "10 litr toza tibbiy spirt",
+    "description": "Yaralarni zararsizlantirish, asboblarni tozalash va yonilg'i sifatida bebaho.",
+    "impactScore": 4,
+    "tags": ["medical", "energy"]
+  },
+  {
+    "id": "bag_rope_climbing",
+    "category": "bagaj",
+    "title": "100 metr alpinist arqoni va karabinlar",
+    "description": "Ventilyatsiya shaxtalari va sirtdagi vayronalarga tushib-chiqish uchun juda zarur.",
+    "impactScore": 3,
+    "tags": ["engineering", "stealth"]
+  },
+  {
+    "id": "bag_crypto_wallet",
+    "category": "bagaj",
+    "title": "Tilla rangli iPhone va 3 ta pauerbank",
+    "description": "Chiroq beradi, fotosuratlar bor, lekin tarmoq yo'q dunyoda asosiy muammoni hal qilmaydi.",
+    "impactScore": -1,
+    "tags": ["morale"]
+  },
+  {
+    "id": "bag_chlorine",
+    "category": "bagaj",
+    "title": "Suv zararsizlantiruvchi xlor tabletkalari (1000 dona)",
+    "description": "Eng iflos ko'lmak suvini ham ichishga yaroqli holga keltiradi.",
+    "impactScore": 4,
+    "tags": ["water", "medical"]
+  },
+  {
+    "id": "bag_dumbbells",
+    "category": "bagaj",
+    "title": "20 kg temir gantellar",
+    "description": "\"Forma yo'qolmasin\" deb olib kirgan. Jismoniy mashq uchun yaxshi, lekin joy egallaydi.",
+    "impactScore": -1,
+    "tags": ["defense"]
+  },
+  {
+    "id": "bag_spice_sack",
+    "category": "bagaj",
+    "title": "Zira, tuz, murch va 20 kg guruch",
+    "description": "Tuzsiz hayot yo'q! Konservalash va mazali taomlar uchun oltin zaxira.",
+    "impactScore": 4,
+    "tags": ["food"]
+  },
+  {
+    "id": "bag_night_vision",
+    "category": "bagaj",
+    "title": "Tungi ko'rish binokli (Teplovizor)",
+    "description": "Zulmatda dushman va issiqlik izlarini 300 metrdan ko'radi.",
+    "impactScore": 4,
+    "tags": ["defense", "stealth"]
+  }
+]

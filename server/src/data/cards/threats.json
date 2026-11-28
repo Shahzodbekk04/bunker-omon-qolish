@@ -1,0 +1,162 @@
+[
+  {
+    "id": "thr_oxygen_fail",
+    "title": "Kislorod tizimi nosozligi",
+    "description": "Asosiy havo nasosi tiqilib qoldi! Bunkerda karbonat angidrid darajasi oshyapti. Zudlik bilan texnik yoki muhandis kerak!",
+    "severity": "kritik",
+    "requiredTags": ["engineering", "energy"],
+    "penaltyScore": 18
+  },
+  {
+    "id": "thr_kitchen_fire",
+    "title": "Oshxonadagi yong'in (oziq-ovqat yonib ketishi)",
+    "description": "Qisqa tutashuv tufayli omborxonaning bir burchagi yondi. Zaxiraning 40% i kul bo'ldi! Endi yangi oziq-ovqat yetishtirish shart.",
+    "severity": "yuqori",
+    "requiredTags": ["food", "water"],
+    "penaltyScore": 16
+  },
+  {
+    "id": "thr_short_circuit",
+    "title": "Qisqa tutashuv va eshiklar bloklanishi",
+    "description": "Elektr taqsimot qutisidan tutun chiqdi, bunker ichki sektorlar eshiklari avtomatik qulflandi. Svet va kodni tiklash kerak.",
+    "severity": "yuqori",
+    "requiredTags": ["energy", "engineering", "science"],
+    "penaltyScore": 15
+  },
+  {
+    "id": "thr_earthquake",
+    "title": "Yer silkinishi va devor yorilishi",
+    "description": "5.8 ballik zilzila bunkerning g'arbiy devorida yoriq paydo qildi. Qurilish ustasi va mustahkam qo'llar bo'lmasa suv yoki gaz kiradi.",
+    "severity": "kritik",
+    "requiredTags": ["engineering", "defense"],
+    "penaltyScore": 17
+  },
+  {
+    "id": "thr_water_filter",
+    "title": "Suv filtri buzilishi",
+    "description": "Quvurdagi suv zang va g'alati kimyoviy modda bilan aralashib kelyapti. Suv tozalash uskunasi yoki mutaxassis kerak.",
+    "severity": "kritik",
+    "requiredTags": ["water", "science", "engineering"],
+    "penaltyScore": 18
+  },
+  {
+    "id": "thr_virus_outbreak",
+    "title": "Bunker ichida virus tarqalishi",
+    "description": "Ventilyatsiya orqali noma'lum isitma qo'zg'atuvchi infeksiya kirdi. Shifokor, dori va yuqori gigiyena bo'lmasa hammaga yuqadi!",
+    "severity": "kritik",
+    "requiredTags": ["medical"],
+    "penaltyScore": 20
+  },
+  {
+    "id": "thr_panic_riot",
+    "title": "Ommaviy vahima va janjal",
+    "description": "Tor xonadagi bosim tufayli odamlar asabiylashib mushtlashish darajasiga yetdi. Kuchli lider yoki psixolog vaziyatni yumshatishi zarur.",
+    "severity": "o'rta",
+    "requiredTags": ["leadership", "morale", "medical"],
+    "penaltyScore": 12
+  },
+  {
+    "id": "thr_airlock_breach",
+    "title": "Tashqaridan shlyuzga hujum",
+    "description": "Tashqaridagi yovvoyi mavjudotlar yoki talonchilar bunker eshigini buzishga urinmoqda! Qurol, himoya va jasorat kerak.",
+    "severity": "yuqori",
+    "requiredTags": ["defense", "leadership"],
+    "penaltyScore": 16
+  },
+  {
+    "id": "thr_mold_spores",
+    "title": "Zaharli mog'or bosishi",
+    "description": "Namlik tufayli devorlar qora mog'or bilan qoplanmoqda. Allergiya va nafas siqilishiga qarshi tibbiy hamda kimyoviy chora zarur.",
+    "severity": "o'rta",
+    "requiredTags": ["medical", "science"],
+    "penaltyScore": 13
+  },
+  {
+    "id": "thr_radio_silence",
+    "title": "Tashqi aloqa uzilishi",
+    "description": "Qutqaruv markazi signal bermoqda, ammo bunker antennasi ishdan chiqqan. Qachon chiqish mumkinligini bilish uchun aloqa tiklanishi shart.",
+    "severity": "o'rta",
+    "requiredTags": ["communication", "science", "energy"],
+    "penaltyScore": 11
+  },
+  {
+    "id": "thr_rat_invasion",
+    "title": "Sichqonlar va parazitlar bosqini",
+    "description": "Kanalizatsiyadan kirgan kemiruvchilar simlarni va oziq qoplarini teshmoqda. Ovchilik, himoya yoki sanitar nazorat kerak.",
+    "severity": "o'rta",
+    "requiredTags": ["defense", "food", "medical"],
+    "penaltyScore": 12
+  },
+  {
+    "id": "thr_diesel_leak",
+    "title": "Yoqilg'i sizib chiqishi",
+    "description": "Zaxira generator baki teshildi! Yoqilg'i hidi bosh og'rig'ini keltirib chiqaryapti va elektr xavf ostida.",
+    "severity": "yuqori",
+    "requiredTags": ["engineering", "energy"],
+    "penaltyScore": 15
+  },
+  {
+    "id": "thr_frost_pipe",
+    "title": "Quvurlar muzlashi",
+    "description": "Tashqi sovuq bunker devorlaridan o'tib, asosiy suv quvurlarini muzlatib qo'ydi. Isitish va chilangarlik ko'nikmasi kerak.",
+    "severity": "yuqori",
+    "requiredTags": ["energy", "engineering", "water"],
+    "penaltyScore": 14
+  },
+  {
+    "id": "thr_darkness_blackout",
+    "title": "To'liq zulmat (Chiroqlarning ommaviy kuyishi)",
+    "description": "Bunkerning barcha asosiy lampalari kuchlanish sakrashidan kuyib ketdi. 3 kunlik qorong'ulik — qo'rquv va ruhiy tushkunlik boshlandi.",
+    "severity": "o'rta",
+    "requiredTags": ["energy", "morale"],
+    "penaltyScore": 12
+  },
+  {
+    "id": "thr_poison_food",
+    "title": "Oziq-ovqatdan zaharlanish",
+    "description": "Bir partiya konservalar aynigan chiqdi! Bir necha kishi oshqozon og'rig'idan qiynalmoqda. Tibbiy yordam va yangi ozuqa kerak.",
+    "severity": "yuqori",
+    "requiredTags": ["medical", "food"],
+    "penaltyScore": 15
+  },
+  {
+    "id": "thr_gas_pocket",
+    "title": "Yer osti metan gazi sizishi",
+    "description": "Bunker ostidagi yoriqdan zaharli gaz ko'tarilmoqda. Zudlik bilan germetiklash va ventilyatsiyani kuchaytirish lozim.",
+    "severity": "kritik",
+    "requiredTags": ["engineering", "science"],
+    "penaltyScore": 17
+  },
+  {
+    "id": "thr_trauma_accident",
+    "title": "Baxtsiz hodisa (Og'ir jarohat)",
+    "description": "Ombor javoni qulab tushdi! Kimdir og'ir jarohat oldi. Malakali tibbiyot va jarrohlik bo'lmasa ahvol og'irlashadi.",
+    "severity": "yuqori",
+    "requiredTags": ["medical"],
+    "penaltyScore": 15
+  },
+  {
+    "id": "thr_supply_theft",
+    "title": "Ichki o'g'irlik va ishonchsizlik",
+    "description": "Tun yarmida kimdir shaxsiy ratsion va batareyalarni o'margan! Tartib o'rnatuvchi lider va sergak nazorat kerak.",
+    "severity": "past",
+    "requiredTags": ["leadership", "defense", "stealth"],
+    "penaltyScore": 10
+  },
+  {
+    "id": "thr_depression_wave",
+    "title": "Chuqur tushkunlik va umidsizlik",
+    "description": "Sirtdan hech qanday signal kelmayotganiga 3 oy bo'ldi. Odamlar qo'lini yuvib qo'ltiqqa urib yotibdi. Ruxiy madad zarur!",
+    "severity": "o'rta",
+    "requiredTags": ["morale", "leadership"],
+    "penaltyScore": 11
+  },
+  {
+    "id": "thr_cyber_lockdown",
+    "title": "Bunker kompyuterining avariya blokirovkasi",
+    "description": "Eski boshqaruv tizimi xatolik berib, suv va havo klapanlarini o'chirib qo'ydi. Dasturchi yoki elektronika ustasi kodni ochishi kerak.",
+    "severity": "yuqori",
+    "requiredTags": ["science", "engineering", "communication"],
+    "penaltyScore": 15
+  }
+]

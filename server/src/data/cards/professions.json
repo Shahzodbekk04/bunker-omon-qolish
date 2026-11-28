@@ -1,0 +1,338 @@
+[
+  {
+    "id": "prof_surgeon",
+    "category": "kasb",
+    "title": "Xirurg (Jarroh)",
+    "description": "12 yillik tajribaga ega umumiy jarroh. Dala sharoitida ham operatsiya qila oladi.",
+    "impactScore": 5,
+    "tags": ["medical"]
+  },
+  {
+    "id": "prof_programmer",
+    "category": "kasb",
+    "title": "Dasturchi (Senior Full-Stack)",
+    "description": "Server, avtonom tizim va elektronika kodlarini yozadi. Ammo elektr o'chsa, faqat mantiqiy fikrlashi qoladi.",
+    "impactScore": 2,
+    "tags": ["science", "communication"]
+  },
+  {
+    "id": "prof_civil_engineer",
+    "category": "kasb",
+    "title": "Quruvchi-muhandis",
+    "description": "Temir-beton konstruksiyalar, bunker ventilyatsiyasi va devor mustahkamlash ustasi.",
+    "impactScore": 5,
+    "tags": ["engineering", "defense"]
+  },
+  {
+    "id": "prof_film_director",
+    "category": "kasb",
+    "title": "O'zbek kino rejissyori",
+    "description": "20 ta serial va melodrama olgan. Bunkerdagi mojarolardan zo'r ssenariy qila oladi, ammo qozon qaynata oladimi?",
+    "impactScore": -1,
+    "tags": ["morale", "communication"]
+  },
+  {
+    "id": "prof_courier",
+    "category": "kasb",
+    "title": "Tezkor kuryer (Yandex/Uzum)",
+    "description": "Shahardagi har bir ko'cha va yerosti yo'lini besh qo'ldek biladi. Tezkor, chidamli va epchil.",
+    "impactScore": 1,
+    "tags": ["stealth", "food"]
+  },
+  {
+    "id": "prof_tabib",
+    "category": "kasb",
+    "title": "Xalq tabibi (Giyohshunos)",
+    "description": "Dorivor o'tlar, asal va zuluk bilan davolaydi. Antibiotik yo'qligida juda foydali, ammo jarrohlik qila olmaydi.",
+    "impactScore": 3,
+    "tags": ["medical", "food"]
+  },
+  {
+    "id": "prof_archaeologist",
+    "category": "kasb",
+    "title": "Arxeolog",
+    "description": "Qadimgi g'orlar, yer osti yo'llari va tuproq qatlamlarini tahlil qilish bo'yicha mutaxassis.",
+    "impactScore": 1,
+    "tags": ["science", "stealth"]
+  },
+  {
+    "id": "prof_parkovshik",
+    "category": "kasb",
+    "title": "Bozor oldidagi parkovshik",
+    "description": "Qalin hushtagi va tayoqchasi bor. Har qanday mashinani 5 santimetr joyga sig'diradi, lekin bunkerdagi foydasi shubhali.",
+    "impactScore": -2,
+    "tags": ["leadership"]
+  },
+  {
+    "id": "prof_psychic",
+    "category": "kasb",
+    "title": "Ekstrasens va folbin",
+    "description": "\"Energetik maydoningiz buzilgan\" deb hammani qo'rqitadi. Ba'zida ruhiy taskin beradi, lekin ilmiy foydasi nol.",
+    "impactScore": -2,
+    "tags": ["morale", "hazard"]
+  },
+  {
+    "id": "prof_agronom",
+    "category": "kasb",
+    "title": "Agronom (Gidroponika ustasi)",
+    "description": "Bitta kartoshkadan bir qop hosil oladi. Yopiq bunkerdagi oziq-ovqat ta'minotining yuragi.",
+    "impactScore": 5,
+    "tags": ["food", "science"]
+  },
+  {
+    "id": "prof_chef",
+    "category": "kasb",
+    "title": "Oshpaz (Choyxona bosh oshpazi)",
+    "description": "Bunker konservalari va turshakdan ham shohona taom tayyorlaydi. Jamoa ruhini ushlab turadi.",
+    "impactScore": 3,
+    "tags": ["food", "morale"]
+  },
+  {
+    "id": "prof_electrician",
+    "category": "kasb",
+    "title": "Yuqori kuchlanishli elektrik",
+    "description": "Generator, akkumulyator, simlar va qisqa tutashuvlarning mutlaq ustasi.",
+    "impactScore": 5,
+    "tags": ["energy", "engineering"]
+  },
+  {
+    "id": "prof_psychologist",
+    "category": "kasb",
+    "title": "Klinik psixolog",
+    "description": "Vahima, klaustrofobiya va guruh ichidagi janjallarni tinchitish ustasi.",
+    "impactScore": 3,
+    "tags": ["morale", "leadership", "medical"]
+  },
+  {
+    "id": "prof_military",
+    "category": "kasb",
+    "title": "Maxsus bo'linma ofitseri",
+    "description": "Qurol ishlata oladi, intizom o'rnatadi va sirtdagi xavflardan himoya qiladi.",
+    "impactScore": 4,
+    "tags": ["defense", "leadership"]
+  },
+  {
+    "id": "prof_teacher",
+    "category": "kasb",
+    "title": "Fizika va kimyo o'qituvchisi",
+    "description": "Qo'lbola filtrlar, batareyalar va bolalar uchun ta'lim tizimini yarata oladi.",
+    "impactScore": 3,
+    "tags": ["science", "water", "morale"]
+  },
+  {
+    "id": "prof_farmer",
+    "category": "kasb",
+    "title": "Fermer (Chorvador)",
+    "description": "Hayvonlarni parvarishlash, yer haydash va sirtga chiqqandan keyin qishloq xo'jaligini tiklash ustasi.",
+    "impactScore": 4,
+    "tags": ["food"]
+  },
+  {
+    "id": "prof_plumber",
+    "category": "kasb",
+    "title": "Chilangar-santexnik",
+    "description": "Suv quvurlari, kanalizatsiya va ventilyatsiya nasoslarisiz bunker bir hafta ham yashamaydi.",
+    "impactScore": 5,
+    "tags": ["water", "engineering"]
+  },
+  {
+    "id": "prof_tamada",
+    "category": "kasb",
+    "title": "To'ylarda boshlovchi (Tamada)",
+    "description": "Ovoz baland, nutq zo'r, har qanday odamni ishontira oladi. Lekin og'ir mehnatga unchalik yaramaydi.",
+    "impactScore": 0,
+    "tags": ["morale", "communication"]
+  },
+  {
+    "id": "prof_epidemiologist",
+    "category": "kasb",
+    "title": "Virusolog-epidemiolog",
+    "description": "Yuqumli kasalliklarni aniqlash, karantin qoidalari va vaksina ustida ishlash tajribasiga ega.",
+    "impactScore": 5,
+    "tags": ["medical", "science"]
+  },
+  {
+    "id": "prof_mechanic",
+    "category": "kasb",
+    "title": "Avtomexanik va dizelchi",
+    "description": "Har qanday eski motor va generatorni bir burab ishga tushira oladi.",
+    "impactScore": 4,
+    "tags": ["engineering", "energy"]
+  },
+  {
+    "id": "prof_blogger",
+    "category": "kasb",
+    "title": "Instablogger (1M obunachi)",
+    "description": "Har kuni kontent olishga odatlangan. Internet yo'q bunkerga moslashishi qiyin, ammo hazil-mutoyibasi bor.",
+    "impactScore": -2,
+    "tags": ["communication"]
+  },
+  {
+    "id": "prof_firefighter",
+    "category": "kasb",
+    "title": "Qutqaruvchi-o't o'chiruvchi",
+    "description": "Yong'inni o'chirish, birinchi yordam ko'rsatish va vayronalar ostidan odam chiqarish ustasi.",
+    "impactScore": 4,
+    "tags": ["defense", "medical", "engineering"]
+  },
+  {
+    "id": "prof_biologist",
+    "category": "kasb",
+    "title": "Genetik-biolog",
+    "description": "DNK, o'simlik mutatsiyalari va radiatsiya ta'sirini o'rganuvchi olim.",
+    "impactScore": 4,
+    "tags": ["science", "reproduction", "medical"]
+  },
+  {
+    "id": "prof_accountant",
+    "category": "kasb",
+    "title": "Bosh hisobchi (Buxgalter)",
+    "description": "Oziq-ovqat va suv ratsionini milligrammgacha aniq taqsimlab beradi. Hech narsa isrof bo'lmaydi.",
+    "impactScore": 2,
+    "tags": ["leadership", "food"]
+  },
+  {
+    "id": "prof_miner",
+    "category": "kasb",
+    "title": "Konchi-shaxtyor",
+    "description": "Yer ostida yashashga o'rgangan, qorong'ulikdan qo'rqmaydi, bunker devorlarini kengaytira oladi.",
+    "impactScore": 4,
+    "tags": ["engineering", "defense"]
+  },
+  {
+    "id": "prof_lawyer",
+    "category": "kasb",
+    "title": "Advokat",
+    "description": "O'zini ham, boshqalarni ham sudda oqlab chiqa oladi. Bahsda yengilmas raqib, ammo jismoniy ishi kam.",
+    "impactScore": 1,
+    "tags": ["leadership", "communication"]
+  },
+  {
+    "id": "prof_vet",
+    "category": "kasb",
+    "title": "Veterinar shifokor",
+    "description": "Hayvonlarni ham, favqulodda vaziyatda odam jarohatlarini ham tikib davolay oladi.",
+    "impactScore": 3,
+    "tags": ["medical", "food"]
+  },
+  {
+    "id": "prof_radio_eng",
+    "category": "kasb",
+    "title": "Aloqa va radar muhandisi",
+    "description": "Antenna yasash, radio chastotalarni tutish va tashqi dunyo bilan aloqa o'rnatish ustasi.",
+    "impactScore": 4,
+    "tags": ["communication", "engineering", "science"]
+  },
+  {
+    "id": "prof_baker",
+    "category": "kasb",
+    "title": "Novvoy (Tandirda non yopuvchi)",
+    "description": "Oddiy un va suvdan ham mazali non pishirib, uzoq muddatga qotirib saqlashni biladi.",
+    "impactScore": 3,
+    "tags": ["food", "morale"]
+  },
+  {
+    "id": "prof_dentist",
+    "category": "kasb",
+    "title": "Stomatolog (Tish shifokori)",
+    "description": "2 yil ichida bitta tish og'rig'i butun bunkerni aqldan ozdirishi mumkin! Tish davolashda tengsiz.",
+    "impactScore": 3,
+    "tags": ["medical"]
+  },
+  {
+    "id": "prof_astrologer",
+    "category": "kasb",
+    "title": "Munajjim (Goroskopchi)",
+    "description": "Yulduzlarga qarab \"Bugun Mars Retrogradda, ovoz bermanglar\" deydi. Yer ostida yulduz ham ko'rinmaydi!",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "prof_tailor",
+    "category": "kasb",
+    "title": "Tikuvchi-dizayner",
+    "description": "Issiq kiyimlar, filtrlovchi niqoblar va yirtilgan himoya kostyumlarini tikishda juda foydali.",
+    "impactScore": 2,
+    "tags": ["engineering", "morale"]
+  },
+  {
+    "id": "prof_chemist",
+    "category": "kasb",
+    "title": "Sanoat kimyogari",
+    "description": "Suvni zararsizlantiruvchi moddalar, sovun, yoqilg'i va dori aralashmalarini tayyorlay oladi.",
+    "impactScore": 5,
+    "tags": ["science", "water", "medical"]
+  },
+  {
+    "id": "prof_hunter",
+    "category": "kasb",
+    "title": "Tog' ovchisi va izquvar",
+    "description": "Sirtda ov qilish, tuzoq qo'yish va yirtqichlardan qo'riqlash bo'yicha professional.",
+    "impactScore": 3,
+    "tags": ["food", "defense", "stealth"]
+  },
+  {
+    "id": "prof_barber",
+    "category": "kasb",
+    "title": "Sartarosh",
+    "description": "Gigiyena va ko'rinishni saqlaydi, lekin apokalipsisda asosiy tirik qolish ko'nikmasi emas.",
+    "impactScore": 0,
+    "tags": ["morale"]
+  },
+  {
+    "id": "prof_nurse",
+    "category": "kasb",
+    "title": "Tajribali hamshira",
+    "description": "Ukol qilish, tomchi dori qo'yish, bemorni parvarishlash va infeksiyadan saqlash ustasi.",
+    "impactScore": 4,
+    "tags": ["medical"]
+  },
+  {
+    "id": "prof_athlete",
+    "category": "kasb",
+    "title": "Og'ir atletikachi (Polvon)",
+    "description": "Juda baquvvat, og'ir tosh va eshiklarni ko'tara oladi, ammo kuniga ikki barobar ko'p ovqat yeydi.",
+    "impactScore": 2,
+    "tags": ["defense", "engineering"]
+  },
+  {
+    "id": "prof_realtor",
+    "category": "kasb",
+    "title": "Rieltor (Uy-joy agenti)",
+    "description": "Bunkerning 2 kvadrat metrlik burchagini ham \"Yevroremont studio\" deb sota oladi, lekin foydasi kam.",
+    "impactScore": -1,
+    "tags": ["communication"]
+  },
+  {
+    "id": "prof_welder_pro",
+    "category": "kasb",
+    "title": "Gaz va elektr payvandchi",
+    "description": "Bunker shlyuzlari, suv baklari va temir to'siqlarni bir pasda yamab tashlaydi.",
+    "impactScore": 4,
+    "tags": ["engineering", "defense"]
+  },
+  {
+    "id": "prof_judge",
+    "category": "kasb",
+    "title": "Qat'iyatli sudya / Hokim",
+    "description": "Qonun-qoida o'rnatadi, guruhni adolat bilan boshqaradi, tartibsizlikka yo'l qo'ymaydi.",
+    "impactScore": 2,
+    "tags": ["leadership"]
+  },
+  {
+    "id": "prof_crypto_trader",
+    "category": "kasb",
+    "title": "Kripto-treyder",
+    "description": "Apokalipsisdan oldin millionlari bor edi, endi esa internet yo'qligi uchun faqat telefonda ekran rasmlarini ko'rsatadi.",
+    "impactScore": -3,
+    "tags": ["hazard"]
+  },
+  {
+    "id": "prof_nuclear_tech",
+    "category": "kasb",
+    "title": "Energetika va reaktor texnigi",
+    "description": "Geotermal, quyosh va avtonom elektr stansiyalarini boshqarish hamda radiatsiya dozimetriyasini biladi.",
+    "impactScore": 5,
+    "tags": ["energy", "engineering", "science"]
+  }
+]

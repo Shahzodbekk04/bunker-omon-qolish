@@ -1,0 +1,162 @@
+[
+  {
+    "id": "item_wet_matches",
+    "title": "Ho'l gugurtlar qutisi",
+    "description": "1998-yilda ishlab chiqarilgan 3 quti gugurt. Quritsa yonsa kerak, lekin oltingugurti biroz to'kilgan.",
+    "impactScore": 0,
+    "tags": ["energy"],
+    "isFunny": true
+  },
+  {
+    "id": "item_seed_vault",
+    "title": "Urug'lar qutisi (Pomidor, bodring, rayhon)",
+    "description": "Germetik yopilgan 40 xil sabzavot va ko'kat urug'lari. Issiqxona bo'lsa, bunkerda choyxona salati tayyor!",
+    "impactScore": 4,
+    "tags": ["food"],
+    "isFunny": false
+  },
+  {
+    "id": "item_teacher_gasmask",
+    "title": "Mehnat ustozining eski protivogazi",
+    "description": "Maktab omboridan qolgan GP-5 protivogazi. Rezina hidi keladi, lekin 2 ta filtri yangi.",
+    "impactScore": 2,
+    "tags": ["defense", "stealth"],
+    "isFunny": true
+  },
+  {
+    "id": "item_old_generator",
+    "title": "Eski sovet dizel generatori",
+    "description": "Shovqini traktornikidan qolishmaydi, lekin qo'li gul usta bo'lsa 500 kishilik chiroq beradi.",
+    "impactScore": 4,
+    "tags": ["energy", "engineering"],
+    "isFunny": false
+  },
+  {
+    "id": "item_inflatable_boat",
+    "title": "Shishiriladigan baliqchi qayiq",
+    "description": "Bunker ichida daryo yo'q, ammo suv toshqini bo'lsa yoki matras o'rnida uxlashga zo'r.",
+    "impactScore": 1,
+    "tags": ["water", "morale"],
+    "isFunny": true
+  },
+  {
+    "id": "item_med_locker",
+    "title": "Zaxira jarrohlik va antibiotik javoni",
+    "description": "Bint, spirt, og'riq qoldiruvchilar va 6 oylik keng spektrli antibiotiklar topildi.",
+    "impactScore": 5,
+    "tags": ["medical"],
+    "isFunny": false
+  },
+  {
+    "id": "item_hydro_lamps",
+    "title": "Fitolampalar va gidroponika quvurlari",
+    "description": "Quyosh nurisiz ham ko'kat va kartoshka yetishtirish imkonini beruvchi tayyor to'plam.",
+    "impactScore": 4,
+    "tags": ["food", "science"],
+    "isFunny": false
+  },
+  {
+    "id": "item_kazan",
+    "title": "60 litrlik cho'yan qozon va kapgir",
+    "description": "Apokalipsis bo'lsa ham osh damlash ruhi saqlanadi! Hatto suv qaynatishga ham bebaho.",
+    "impactScore": 3,
+    "tags": ["food", "morale"],
+    "isFunny": true
+  },
+  {
+    "id": "item_radio_station",
+    "title": "Qisqa to'lqinli harbiy ratsiya",
+    "description": "Batareyasi o'tirgan, lekin elektr ulansa boshqa tirik qolgan bunkerlarni topish mumkin.",
+    "impactScore": 3,
+    "tags": ["communication", "science"],
+    "isFunny": false
+  },
+  {
+    "id": "item_water_distiller",
+    "title": "Sanoat suv distillatori",
+    "description": "Hatto zaharlangan yoki sho'r suvni ham ichishga yaroqli qilib tozalab beradi.",
+    "impactScore": 5,
+    "tags": ["water"],
+    "isFunny": false
+  },
+  {
+    "id": "item_narada_chess",
+    "title": "Narda, shaxmat va 200 ta kitob",
+    "description": "2 yil davomida bir-birimizni bo'g'ib qo'ymasligimiz uchun eng yaxshi psixologik dori.",
+    "impactScore": 2,
+    "tags": ["morale"],
+    "isFunny": false
+  },
+  {
+    "id": "item_welder",
+    "title": "Payvandlash apparati va elektrodlar",
+    "description": "Yorilgan devor, singan eshik yoki quvurlarni zudlik bilan ta'mirlash uchun mukammal uskuna.",
+    "impactScore": 4,
+    "tags": ["engineering", "defense"],
+    "isFunny": false
+  },
+  {
+    "id": "item_broken_tv",
+    "title": "Ekrani singan televizor va 100 ta kassetalar",
+    "description": "\"Shaytanat\"ning barcha qismlari bor, afsuski videomagnitofonning tasmasi chaynalib qolgan.",
+    "impactScore": -1,
+    "tags": ["morale"],
+    "isFunny": true
+  },
+  {
+    "id": "item_dried_fruits",
+    "title": "3 qop turshak, mayiz va yong'oq",
+    "description": "Vitamin va quvvat manbai! Shakar o'rniga ham ketadi, immunitetni ko'taradi.",
+    "impactScore": 3,
+    "tags": ["food", "medical"],
+    "isFunny": false
+  },
+  {
+    "id": "item_crossbow",
+    "title": "Ov arbaleti va 30 ta o'q",
+    "description": "Ovozsiz qurol. Sirtga chiqishga to'g'ri kelsa, hech kimni cho'chitmay ov qilish yoki himoyalanish mumkin.",
+    "impactScore": 3,
+    "tags": ["defense", "stealth"],
+    "isFunny": false
+  },
+  {
+    "id": "item_expired_kefir",
+    "title": "Muddati 2019-yilda o'tgan konservalar",
+    "description": "Bankalarning yarmi shishib ketgan. Kimdir sinab ko'rmaguncha zaharmi yo ovqatmi bilib bo'lmaydi.",
+    "impactScore": -2,
+    "tags": ["hazard"],
+    "isFunny": true
+  },
+  {
+    "id": "item_solar_panels",
+    "title": "Buklanadigan quyosh panellari (4 dona)",
+    "description": "Agar sirtda quyosh ko'rinsa, bepul elektr manbai. Aks holda bunker shiftida bezak.",
+    "impactScore": 2,
+    "tags": ["energy"],
+    "isFunny": false
+  },
+  {
+    "id": "item_toolbox_pro",
+    "title": "Bunker ustasi sandig'i (to'liq komplekt)",
+    "description": "Klyuchlar, otvertkalar, bolg'a, izolyatsiya lentasi — har qanday nosozlikning dushmani.",
+    "impactScore": 4,
+    "tags": ["engineering"],
+    "isFunny": false
+  },
+  {
+    "id": "item_karaoke_mic",
+    "title": "Simsiz karaoke mikrofoni",
+    "description": "Batareyasi to'la! Ba'zilar uchun stressdan chiqish vositasi, boshqalar uchun esa haqiqiy qiynoq.",
+    "impactScore": 0,
+    "tags": ["morale", "hazard"],
+    "isFunny": true
+  },
+  {
+    "id": "item_oxygen_cylinders",
+    "title": "6 ta zaxira kislorod balloni",
+    "description": "Ventilyatsiya tizimi ishdan chiqqan taqdirda bunkerga 3 haftalik qo'shimcha havo beradi.",
+    "impactScore": 4,
+    "tags": ["medical", "engineering"],
+    "isFunny": false
+  }
+]
