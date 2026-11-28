@@ -25,6 +25,7 @@ import { usePwaInstall } from './hooks/usePwaInstall';
 import { narratorPlayer } from './utils/narratorPlayer';
 import { emitWithAck, getSocket } from './utils/socket';
 import { soundEngine } from './utils/sound';
+import { preloadBunkerIntroVideo } from './utils/videoPreloader';
 import {
   clearSession,
   getSavedPlayerName,
@@ -73,6 +74,10 @@ export function App() {
 
   useEffect(() => {
     void refreshHealth();
+    const preloadTimer = setTimeout(() => {
+      void preloadBunkerIntroVideo();
+    }, 600);
+    return () => clearTimeout(preloadTimer);
   }, [refreshHealth]);
 
   const { canInstall, promptInstall } = usePwaInstall();
