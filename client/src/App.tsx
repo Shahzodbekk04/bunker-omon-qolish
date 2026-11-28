@@ -10,6 +10,7 @@ import type {
   RoomSettings,
   SpecialActionRequest,
 } from '@bunker/shared';
+import { BunkerGateCutscene } from './components/common/BunkerGateCutscene';
 import { GoogleAiKeyModal } from './components/common/GoogleAiKeyModal';
 import { NarratorBanner } from './components/common/NarratorBanner';
 import { ReactionOverlay } from './components/common/ReactionOverlay';
@@ -52,7 +53,11 @@ export function App() {
   const [geminiAvailable, setGeminiAvailable] = useState(false);
   const [openDrawer, setOpenDrawer] = useState<VaultDrawerType>(null);
   const [reactions, setReactions] = useState<ReactionEvent[]>([]);
+  const [showGateCutscene, setShowGateCutscene] = useState(false);
   const seenAnnouncementIdsRef = useRef<Set<string>>(new Set());
+  const prevPhaseRef = useRef<ClientGameState['phase'] | null>(null);
+  const showGateCutsceneRef = useRef(false);
+  const deferredIntroAnnouncementRef = useRef<NarratorAnnouncement | null>(null);
 
   const refreshHealth = useCallback(async () => {
     try {
@@ -91,7 +96,30 @@ export function App() {
       const oldest = seenAnnouncementIdsRef.current.values().next().value;
       if (oldest) seenAnnouncementIdsRef.current.delete(oldest);
     }
+
+    // Hold intro voice until the full-screen bunker gate finishes opening, while prefetching audio now
+    if (
+      showGateCutsceneRef.current ||
+      (ann.category === 'intro' && prevPhaseRef.current !== 'INTRO')
+    ) {
+      deferredIntroAnnouncementRef.current = ann;
+      if (ann.speak !== false) {
+        narratorPlayer.prefetch(ann.text);
+      }
+      return;
+    }
+
     narratorPlayer.enqueue(ann);
+  }, []);
+
+  const handleGateCutsceneComplete = useCallback(() => {
+    showGateCutsceneRef.current = false;
+    setShowGateCutscene(false);
+    const pending = deferredIntroAnnouncementRef.current;
+    deferredIntroAnnouncementRef.current = null;
+    if (pending) {
+      narratorPlayer.enqueue(pending);
+    }
   }, []);
 
   useEffect(() => {
@@ -136,6 +164,40 @@ export function App() {
     };
 
     const onRoomState = (state: ClientGameState) => {
+      const prevPhase = prevPhaseRef.current;
+      prevPhaseRef.current = state.phase;
+
+      if (state.phase === 'LOBBY') {
+        try {
+          sessionStorage.removeItem('bunker_cutscene_seen');
+        } catch {
+          // ignore
+        }
+        showGateCutsceneRef.current = false;
+        setShowGateCutscene(false);
+        deferredIntroAnnouncementRef.current = null;
+      } else if (state.phase === 'INTRO' && prevPhase !== 'INTRO') {
+        const cutsceneKey = `${state.roomCode}:${state.catastrophe?.id ?? 'intro'}`;
+        let alreadySeen = false;
+        try {
+          alreadySeen =
+            sessionStorage.getItem('bunker_cutscene_seen') === cutsceneKey;
+          if (!alreadySeen) {
+            sessionStorage.setItem('bunker_cutscene_seen', cutsceneKey);
+          }
+        } catch {
+          // ignore storage errors
+        }
+        if (!alreadySeen) {
+          showGateCutsceneRef.current = true;
+          setShowGateCutscene(true);
+        } else if (deferredIntroAnnouncementRef.current) {
+          const pending = deferredIntroAnnouncementRef.current;
+          deferredIntroAnnouncementRef.current = null;
+          narratorPlayer.enqueue(pending);
+        }
+      }
+
       setGameState(state);
       setGeminiAvailable(state.geminiEnabledOnServer);
       setLoading(false);
@@ -156,6 +218,14 @@ export function App() {
     };
 
     const onSoundCue = ({ cue }: { cue: string }) => {
+      if (
+        cue === 'siren' &&
+        (showGateCutsceneRef.current ||
+          prevPhaseRef.current === null ||
+          prevPhaseRef.current === 'LOBBY')
+      ) {
+        return;
+      }
       soundEngine.playCue(cue);
     };
 
@@ -224,6 +294,15 @@ export function App() {
   const handleLeaveRoom = () => {
     narratorPlayer.stop();
     seenAnnouncementIdsRef.current.clear();
+    prevPhaseRef.current = null;
+    showGateCutsceneRef.current = false;
+    deferredIntroAnnouncementRef.current = null;
+    setShowGateCutscene(false);
+    try {
+      sessionStorage.removeItem('bunker_cutscene_seen');
+    } catch {
+      // ignore
+    }
     getSocket().emit('leave_room');
     clearSession();
     setGameState(null);
@@ -421,6 +500,12 @@ export function App() {
       )}
 
       <ReactionOverlay reactions={reactions} />
+      {showGateCutscene && (
+        <BunkerGateCutscene
+          catastropheTitle={gameState?.catastrophe?.title}
+          onComplete={handleGateCutsceneComplete}
+        />
+      )}
       <RulesModal open={rulesOpen} onClose={() => setRulesOpen(false)} />
       <GoogleAiKeyModal
         open={keyModalOpen}

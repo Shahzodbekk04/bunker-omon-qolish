@@ -205,6 +205,11 @@ class UzbekNarratorPlayer {
     this.emitStatus({ needsApiKey: false, errorMessage: null });
   }
 
+  public prefetch(text: string): void {
+    if (!this.enabled || !text.trim()) return;
+    void this.fetchAudioUrl(text).catch(() => {});
+  }
+
   private async fetchAudioUrl(text: string): Promise<string> {
     const voice = this.voice;
     const key = `${voice}::${text}`;
