@@ -194,10 +194,6 @@ class BunkerThemeMusicPlayer {
   }
 
   private syncPlayback(): void {
-    const el = this.ensureAudio();
-    if (!el) return;
-    el.volume = this.volume;
-
     const shouldPlay =
       this.enabled &&
       this.volume > 0 &&
@@ -212,6 +208,10 @@ class BunkerThemeMusicPlayer {
       this.emit();
       return;
     }
+
+    const el = this.ensureAudio();
+    if (!el) return;
+    el.volume = this.volume;
 
     if (!el.paused) {
       this.playing = true;

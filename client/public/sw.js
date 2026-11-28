@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bunker-uz-v9';
+const CACHE_NAME = 'bunker-uz-v10';
 const SHELL_ASSETS = [
   '/',
   '/manifest.json',
