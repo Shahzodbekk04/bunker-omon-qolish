@@ -13,6 +13,9 @@ const KEYS = {
   VOICE_MODE: 'bunker_voice_mode',
   NARRATOR_ON: 'bunker_narrator_enabled',
   NARRATOR_VOICE: 'bunker_narrator_voice',
+  MUSIC_ON: 'bunker_music_enabled',
+  MUSIC_VOL: 'bunker_music_volume',
+  MUSIC_SCOPE: 'bunker_music_scope',
 };
 
 export function getSavedPlayerName(): string {
@@ -122,6 +125,64 @@ export function getSavedNarratorVoice(): NarratorVoice {
 export function saveNarratorVoice(voice: NarratorVoice): void {
   try {
     localStorage.setItem(KEYS.NARRATOR_VOICE, voice);
+  } catch {
+    // ignore
+  }
+}
+
+export function getSavedMusicEnabled(): boolean {
+  try {
+    const val = localStorage.getItem(KEYS.MUSIC_ON);
+    return val === null ? true : val === 'true';
+  } catch {
+    return true;
+  }
+}
+
+export function saveMusicEnabled(enabled: boolean): void {
+  try {
+    localStorage.setItem(KEYS.MUSIC_ON, enabled ? 'true' : 'false');
+  } catch {
+    // ignore
+  }
+}
+
+export function getSavedMusicVolume(): number {
+  try {
+    const raw = localStorage.getItem(KEYS.MUSIC_VOL);
+    if (raw === null) return 0.5;
+    const num = Number(raw);
+    if (!Number.isFinite(num)) return 0.5;
+    return Math.max(0, Math.min(1, num));
+  } catch {
+    return 0.5;
+  }
+}
+
+export function saveMusicVolume(volume: number): void {
+  try {
+    const clamped = Math.max(0, Math.min(1, volume));
+    localStorage.setItem(KEYS.MUSIC_VOL, String(clamped));
+  } catch {
+    // ignore
+  }
+}
+
+export type MusicScope = 'home' | 'always';
+
+export function getSavedMusicScope(): MusicScope {
+  try {
+    return localStorage.getItem(KEYS.MUSIC_SCOPE) === 'always'
+      ? 'always'
+      : 'home';
+  } catch {
+    return 'home';
+  }
+}
+
+export function saveMusicScope(scope: MusicScope): void {
+  try {
+    localStorage.setItem(KEYS.MUSIC_SCOPE, scope);
   } catch {
     // ignore
   }

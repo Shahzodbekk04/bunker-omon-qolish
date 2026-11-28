@@ -15,6 +15,7 @@ import { GoogleAiKeyModal } from './components/common/GoogleAiKeyModal';
 import { NarratorBanner } from './components/common/NarratorBanner';
 import { ReactionOverlay } from './components/common/ReactionOverlay';
 import { RulesModal } from './components/common/RulesModal';
+import { SettingsModal } from './components/common/SettingsModal';
 import { TerminalHeader } from './components/common/TerminalHeader';
 import { GameLayout, type VaultDrawerType } from './components/game/GameLayout';
 import { FinalScreen } from './components/screens/FinalScreen';
@@ -25,6 +26,7 @@ import { usePwaInstall } from './hooks/usePwaInstall';
 import { narratorPlayer } from './utils/narratorPlayer';
 import { emitWithAck, getSocket } from './utils/socket';
 import { soundEngine } from './utils/sound';
+import { themeMusicPlayer } from './utils/themeMusicPlayer';
 import { preloadBunkerIntroVideo } from './utils/videoPreloader';
 import {
   clearSession,
@@ -50,6 +52,7 @@ export function App() {
     narratorPlayer.getVoice(),
   );
   const [rulesOpen, setRulesOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [keyModalOpen, setKeyModalOpen] = useState(false);
   const [geminiAvailable, setGeminiAvailable] = useState(false);
   const [openDrawer, setOpenDrawer] = useState<VaultDrawerType>(null);
@@ -79,6 +82,13 @@ export function App() {
     }, 600);
     return () => clearTimeout(preloadTimer);
   }, [refreshHealth]);
+
+  useEffect(() => {
+    themeMusicPlayer.setContext({
+      isHomeScreen: !gameState,
+      inCutscene: showGateCutscene,
+    });
+  }, [gameState, showGateCutscene]);
 
   const { canInstall, promptInstall } = usePwaInstall();
 
@@ -393,6 +403,7 @@ export function App() {
         onInstallPwa={() => {
           void promptInstall();
         }}
+        onOpenSettings={() => setSettingsOpen(true)}
         onOpenRules={() => setRulesOpen(true)}
         onLeaveRoom={gameState ? handleLeaveRoom : undefined}
         onOpenMyCards={() =>
@@ -429,6 +440,7 @@ export function App() {
           narratorVoice={narratorVoice}
           onChangeNarratorVoice={handleChangeNarratorVoice}
           onOpenKeyModal={() => setKeyModalOpen(true)}
+          onOpenSettings={() => setSettingsOpen(true)}
           onInstallPwa={() => {
             void promptInstall();
           }}
@@ -528,6 +540,16 @@ export function App() {
         />
       )}
       <RulesModal open={rulesOpen} onClose={() => setRulesOpen(false)} />
+      <SettingsModal
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        sfxMuted={muted}
+        onToggleSfxMute={handleToggleMute}
+        narratorEnabled={narratorEnabled}
+        narratorVoice={narratorVoice}
+        onToggleNarrator={handleToggleNarrator}
+        onChangeNarratorVoice={handleChangeNarratorVoice}
+      />
       <GoogleAiKeyModal
         open={keyModalOpen}
         onClose={() => setKeyModalOpen(false)}

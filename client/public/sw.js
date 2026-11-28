@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bunker-uz-v7';
+const CACHE_NAME = 'bunker-uz-v8';
 const SHELL_ASSETS = [
   '/',
   '/manifest.json',
@@ -31,7 +31,8 @@ self.addEventListener('fetch', (event) => {
     event.request.headers.has('range') ||
     url.pathname.startsWith('/api') ||
     url.pathname.startsWith('/socket.io') ||
-    url.pathname.startsWith('/videos')
+    url.pathname.startsWith('/videos') ||
+    url.pathname.startsWith('/audio')
   ) {
     return;
   }

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import type { BotDifficulty, NarratorVoice } from '@bunker/shared';
 import { BOT_DIFFICULTY_LABELS } from '@bunker/shared';
@@ -8,15 +8,23 @@ import {
   Cpu,
   Download,
   KeyRound,
+  Music,
+  PauseCircle,
   PlusCircle,
   Radiation,
   Radio,
+  Settings,
   ShieldAlert,
   Smartphone,
   Users,
   Volume2,
+  VolumeX,
 } from 'lucide-react';
 import { narratorPlayer } from '../../utils/narratorPlayer';
+import {
+  themeMusicPlayer,
+  type ThemeMusicStatus,
+} from '../../utils/themeMusicPlayer';
 import { BunkerHeroVisual } from '../common/BunkerHeroVisual';
 
 interface HomeScreenProps {
@@ -29,6 +37,7 @@ interface HomeScreenProps {
   narratorVoice: NarratorVoice;
   onChangeNarratorVoice: (v: NarratorVoice) => void;
   onOpenKeyModal: () => void;
+  onOpenSettings: () => void;
   onInstallPwa: () => void;
   onCreateRoom: (name: string) => void;
   onJoinRoom: (roomCode: string, name: string) => void;
@@ -49,6 +58,7 @@ export function HomeScreen({
   narratorVoice,
   onChangeNarratorVoice,
   onOpenKeyModal,
+  onOpenSettings,
   onInstallPwa,
   onCreateRoom,
   onJoinRoom,
@@ -58,6 +68,18 @@ export function HomeScreen({
   const [roomCode, setRoomCode] = useState(initialRoomCode || '');
   const [soloPlayers, setSoloPlayers] = useState(6);
   const [soloDifficulty, setSoloDifficulty] = useState<BotDifficulty>('medium');
+  const [musicStatus, setMusicStatus] = useState<ThemeMusicStatus>({
+    enabled: true,
+    volume: 0.5,
+    scope: 'home',
+    playing: false,
+    pausedForAi: false,
+    blockedByAutoplay: false,
+  });
+
+  useEffect(() => {
+    return themeMusicPlayer.subscribe(setMusicStatus);
+  }, []);
 
   const trimmedName = name.trim();
 
@@ -114,6 +136,53 @@ export function HomeScreen({
                 <Smartphone className="h-3.5 w-3.5 text-cyan-400" />
                 <span>PC va Telefon (PWA)</span>
               </div>
+            </div>
+
+            {/* Official Theme Song Quick Pill + Settings Shortcut */}
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              {musicStatus.blockedByAutoplay ? (
+                <button
+                  type="button"
+                  onClick={() => themeMusicPlayer.unlockAndPlay()}
+                  className="inline-flex animate-pulse items-center gap-1.5 rounded-xl border border-amber-400 bg-amber-500/20 px-3 py-1.5 text-xs font-extrabold text-amber-200 transition hover:bg-amber-500/30"
+                >
+                  <Music className="h-3.5 w-3.5" />
+                  <span>BUNKER Ashulasini yoqish</span>
+                </button>
+              ) : musicStatus.pausedForAi ? (
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-500/40 bg-cyan-950/40 px-3 py-1.5 text-xs font-bold text-cyan-200">
+                  <PauseCircle className="h-3.5 w-3.5" />
+                  <span>AI gapirmoqda • Ashula pauzada</span>
+                </span>
+              ) : musicStatus.enabled && musicStatus.volume > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => themeMusicPlayer.setEnabled(false)}
+                  title="Ashulani o'chirish"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-500/45 bg-emerald-500/15 px-3 py-1.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-500/25"
+                >
+                  <Music className="h-3.5 w-3.5 animate-pulse" />
+                  <span>BUNKER Ashulasi • O&apos;chirish</span>
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => themeMusicPlayer.setEnabled(true)}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900/75 px-3 py-1.5 text-xs font-bold text-slate-400 transition hover:border-amber-500/40 hover:text-amber-200"
+                >
+                  <VolumeX className="h-3.5 w-3.5" />
+                  <span>Ashula o&apos;chirilgan • Yoqish</span>
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={onOpenSettings}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/75 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-amber-500/50 hover:text-amber-200"
+              >
+                <Settings className="h-3.5 w-3.5 text-amber-300" />
+                <span>Nastroyka</span>
+              </button>
             </div>
           </div>
 
