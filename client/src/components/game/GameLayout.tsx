@@ -76,7 +76,7 @@ export function GameLayout({
   };
 
   return (
-    <main className="mx-auto flex w-full max-w-6xl flex-1 min-h-0 flex-col px-2.5 py-2 sm:px-5 sm:py-4 md:overflow-hidden">
+    <main className="mx-auto flex w-full max-w-6xl flex-1 min-h-0 flex-col overflow-y-auto px-2.5 py-1.5 sm:px-5 sm:py-4 md:overflow-hidden">
       {errorMsg && (
         <div className="mb-2.5 shrink-0 rounded-xl border border-rose-500/55 bg-rose-950/60 px-4 py-2 text-xs font-semibold text-rose-200">
           {errorMsg}
@@ -85,7 +85,7 @@ export function GameLayout({
 
       {/* Stage 1: ROUND_EVENT */}
       {gameState.phase === 'ROUND_EVENT' && (
-        <div className="flex min-h-0 flex-1 items-center justify-center">
+        <div className="my-auto flex w-full justify-center py-1">
           <motion.section
             initial={{ scale: 0.94, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}

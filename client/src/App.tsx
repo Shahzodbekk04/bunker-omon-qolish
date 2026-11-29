@@ -374,9 +374,7 @@ export function App() {
   return (
     <div
       className={`bunker-grid-bg crt-scanlines relative flex flex-col ${
-        isLockedSingleViewport
-          ? 'min-h-dvh md:h-dvh md:overflow-hidden'
-          : 'min-h-dvh'
+        isLockedSingleViewport ? 'h-dvh overflow-hidden' : 'min-h-dvh'
       }`}
     >
       {/* Persistent Underground Bunker Corridor Backdrop (from Intro Video) across all sections */}

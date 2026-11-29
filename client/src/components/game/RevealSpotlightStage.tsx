@@ -78,7 +78,7 @@ export function RevealSpotlightStage({
   };
 
   return (
-    <div className="flex h-full min-h-0 flex-col justify-between gap-2 sm:gap-3">
+    <div className="flex min-h-full flex-col justify-between gap-2 sm:gap-3 md:h-full md:min-h-0">
       {/* Top Turn Queue Strip */}
       <div className="vault-well flex shrink-0 items-center gap-1.5 overflow-x-auto rounded-xl px-2.5 py-1.5 sm:px-3 sm:py-2">
         <span className="shrink-0 font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">
@@ -109,7 +109,7 @@ export function RevealSpotlightStage({
       </div>
 
       {/* Center Speaker Spotlight Console */}
-      <div className="bunker-spotlight-glow flex min-h-0 flex-1 items-center justify-center rounded-3xl">
+      <div className="bunker-spotlight-glow flex flex-1 items-center justify-center rounded-3xl md:min-h-0">
         <motion.div
           key={`${speaker.id}-${thisRoundSlot?.category ?? 'waiting'}`}
           initial={{ opacity: 0, scale: 0.96 }}

@@ -169,7 +169,7 @@ export function DiscussionStage({
           </button>
         </div>
       ) : (
-        <section className="terminal-panel flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl">
+        <section className="terminal-panel flex min-h-[240px] flex-1 flex-col overflow-hidden rounded-2xl sm:min-h-0">
           <div className="flex shrink-0 items-center justify-between gap-2 border-b border-slate-700/70 px-3 py-1.5 sm:px-4 sm:py-2">
             <div className="flex min-w-0 items-center gap-1.5 truncate font-mono text-[11px] font-black uppercase tracking-wider text-amber-300 sm:gap-2 sm:text-xs">
               <MessageSquare className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
@@ -206,10 +206,10 @@ export function DiscussionStage({
             </div>
           </div>
 
-          {/* Chat Feed (minimum readable height on mobile, internal scroll) */}
+          {/* Chat Feed (internal scroll inside bounded viewport) */}
           <div
             ref={chatScrollRef}
-            className="min-h-[200px] flex-1 space-y-2 overflow-y-auto p-2.5 text-xs sm:min-h-0 sm:p-3.5 sm:text-sm"
+            className="min-h-0 flex-1 space-y-2 overflow-y-auto p-2.5 text-xs sm:p-3.5 sm:text-sm"
           >
             {gameState.chat.map((msg) => {
               if (msg.isSystem) {
