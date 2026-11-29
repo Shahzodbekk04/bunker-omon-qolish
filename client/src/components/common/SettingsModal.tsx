@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import type { NarratorVoice } from '@bunker/shared';
 import {
+  BookOpen,
   Music,
   PauseCircle,
   Radio,
@@ -25,6 +26,7 @@ interface SettingsModalProps {
   narratorVoice: NarratorVoice;
   onToggleNarrator: () => void;
   onChangeNarratorVoice: (voice: NarratorVoice) => void;
+  onOpenRules?: () => void;
 }
 
 export function SettingsModal({
@@ -36,6 +38,7 @@ export function SettingsModal({
   narratorVoice,
   onToggleNarrator,
   onChangeNarratorVoice,
+  onOpenRules,
 }: SettingsModalProps) {
   const [music, setMusic] = useState<ThemeMusicStatus>({
     enabled: true,
@@ -67,10 +70,10 @@ export function SettingsModal({
             animate={{ scale: 1, opacity: 1, y: 0 }}
             exit={{ scale: 0.94, opacity: 0, y: 12 }}
             onClick={(e) => e.stopPropagation()}
-            className="terminal-panel bunker-rivets w-full max-w-md overflow-hidden rounded-2xl border-amber-500/45"
+            className="terminal-panel bunker-rivets flex max-h-[90dvh] w-full max-w-md flex-col overflow-hidden rounded-2xl border-amber-500/45"
           >
-            <div className="hazard-stripes h-2.5" />
-            <div className="p-5 sm:p-6">
+            <div className="hazard-stripes h-2.5 shrink-0" />
+            <div className="overflow-y-auto p-4 sm:p-6">
               <div className="flex items-center justify-between border-b border-slate-700/70 pb-3">
                 <div className="flex items-center gap-2 text-amber-300">
                   <Settings className="h-5 w-5" />
@@ -256,10 +259,24 @@ export function SettingsModal({
                 </div>
               </div>
 
+              {onOpenRules && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    onClose();
+                    onOpenRules();
+                  }}
+                  className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/80 py-2.5 text-xs font-bold text-slate-200 hover:border-amber-500/50 hover:text-amber-200"
+                >
+                  <BookOpen className="h-4 w-4 text-amber-400" />
+                  O&apos;yin qoidalari va yo&apos;riqnoma
+                </button>
+              )}
+
               <button
                 type="button"
                 onClick={onClose}
-                className="mt-5 w-full rounded-xl bg-amber-500 py-3 text-sm font-black text-slate-950 hover:bg-amber-400"
+                className="mt-3 w-full rounded-xl bg-amber-500 py-3 text-sm font-black text-slate-950 hover:bg-amber-400"
               >
                 Saqlash va Yopish
               </button>

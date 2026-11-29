@@ -98,12 +98,12 @@ export function HomeScreen({
   };
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center px-4 py-6 sm:px-6">
+    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center px-3 py-3 sm:px-6 sm:py-6">
       {/* Hero Banner */}
       <motion.section
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
-        className="terminal-panel bunker-rivets relative overflow-hidden rounded-2xl p-5 sm:p-8"
+        className="terminal-panel bunker-rivets relative overflow-hidden rounded-2xl p-4 sm:p-8"
       >
         <div className="hazard-stripes absolute inset-x-0 top-0 h-2.5" />
         <div className="grid items-center gap-5 lg:grid-cols-12 lg:gap-7">

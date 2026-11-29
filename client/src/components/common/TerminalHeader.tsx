@@ -103,21 +103,21 @@ export function TerminalHeader({
     gameState?.threats.filter((t) => !t.neutralized).length ?? 0;
 
   return (
-    <header className="sticky top-0 z-30 shrink-0 border-b border-amber-500/25 bg-[#090c11]/95 px-3 py-2 backdrop-blur-md sm:px-5">
-      <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2">
+    <header className="sticky top-0 z-30 shrink-0 border-b border-amber-500/25 bg-[#090c11]/95 px-2.5 py-1.5 backdrop-blur-md sm:px-5 sm:py-2">
+      <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-1.5 sm:gap-2">
         {/* Brand & Connection */}
-        <div className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg border-2 border-amber-500/50 bg-gradient-to-br from-amber-500/20 to-slate-900 text-amber-400 shadow-inner">
-            <Radiation className="h-5 w-5" />
+        <div className="flex min-w-0 items-center gap-2 sm:gap-2.5">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border-2 border-amber-500/50 bg-gradient-to-br from-amber-500/20 to-slate-900 text-amber-400 shadow-inner sm:h-9 sm:w-9">
+            <Radiation className="h-4 w-4 sm:h-5 sm:w-5" />
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="font-mono text-sm font-black tracking-wider text-amber-300 sm:text-base">
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 sm:gap-2">
+              <span className="font-mono text-xs font-black tracking-wider text-amber-300 sm:text-base">
                 BUNKER
               </span>
               <span
                 title={connected ? 'Serverga ulangan' : 'Qayta ulanmoqda...'}
-                className={`inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-[10px] font-semibold ${
+                className={`inline-flex items-center gap-1 rounded-full px-1 py-0.5 text-[10px] font-semibold sm:px-1.5 ${
                   connected
                     ? 'bg-emerald-500/15 text-emerald-300'
                     : 'animate-pulse bg-rose-500/20 text-rose-300'
@@ -130,21 +130,21 @@ export function TerminalHeader({
                 )}
               </span>
               {gameState && (
-                <span className="rounded border border-amber-500/35 bg-amber-500/10 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
+                <span className="rounded border border-amber-500/35 bg-amber-500/10 px-1 py-0.5 font-mono text-[10px] font-bold text-amber-300 sm:px-1.5">
                   #{gameState.roomCode}
                 </span>
               )}
             </div>
 
             {gameState && (
-              <div className="mt-0.5 flex items-center gap-1.5 text-[11px] text-slate-300">
+              <div className="mt-0.5 flex items-center gap-1 truncate text-[10px] text-slate-300 sm:gap-1.5 sm:text-[11px]">
                 {gameState.round > 0 && (
                   <span className="font-mono font-bold text-emerald-300">
-                    {gameState.round}-raund
+                    {gameState.round}-r
                   </span>
                 )}
                 {gameState.round > 0 && <span className="text-slate-600">•</span>}
-                <span className="font-semibold text-amber-200">
+                <span className="truncate font-semibold text-amber-200">
                   {PHASE_LABELS[gameState.phase]}
                 </span>
               </div>
@@ -158,34 +158,34 @@ export function TerminalHeader({
             <button
               type="button"
               onClick={onOpenMyCards}
-              className={`relative inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-extrabold transition md:flex-none ${
+              className={`relative inline-flex h-8 flex-1 items-center justify-center gap-1 rounded-xl border px-2 text-[11px] font-extrabold transition sm:h-9 sm:gap-1.5 sm:px-3 sm:text-xs md:flex-none ${
                 isMyRevealTurn
                   ? 'animate-pulse border-amber-400 bg-amber-500 text-slate-950 shadow-[0_0_16px_rgba(245,158,11,0.45)]'
                   : 'border-amber-500/45 bg-amber-500/15 text-amber-200 hover:bg-amber-500/25'
               }`}
             >
-              <Layers className="h-4 w-4" />
+              <Layers className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               <span>Kartalarim</span>
             </button>
 
             <button
               type="button"
               onClick={onOpenRoster}
-              className="inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-600/70 bg-slate-800/80 px-3 text-xs font-bold text-slate-200 hover:border-cyan-400/60 hover:text-cyan-200 md:flex-none"
+              className="inline-flex h-8 flex-1 items-center justify-center gap-1 rounded-xl border border-slate-600/70 bg-slate-800/80 px-2 text-[11px] font-bold text-slate-200 hover:border-cyan-400/60 hover:text-cyan-200 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-xs md:flex-none"
             >
-              <Users className="h-4 w-4 text-cyan-400" />
+              <Users className="h-3.5 w-3.5 text-cyan-400 sm:h-4 sm:w-4" />
               <span>O&apos;yinchilar</span>
             </button>
 
             <button
               type="button"
               onClick={onOpenThreats}
-              className="relative inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-600/70 bg-slate-800/80 px-3 text-xs font-bold text-slate-200 hover:border-rose-400/60 hover:text-rose-200 md:flex-none"
+              className="relative inline-flex h-8 flex-1 items-center justify-center gap-1 rounded-xl border border-slate-600/70 bg-slate-800/80 px-2 text-[11px] font-bold text-slate-200 hover:border-rose-400/60 hover:text-rose-200 sm:h-9 sm:gap-1.5 sm:px-3 sm:text-xs md:flex-none"
             >
-              <ShieldAlert className="h-4 w-4 text-rose-400" />
+              <ShieldAlert className="h-3.5 w-3.5 text-rose-400 sm:h-4 sm:w-4" />
               <span>Tahdid</span>
               {activeThreatsCount > 0 && (
-                <span className="rounded-full bg-rose-500 px-1.5 py-0.5 font-mono text-[10px] font-black text-white">
+                <span className="rounded-full bg-rose-500 px-1.5 py-0.5 font-mono text-[9px] font-black text-white sm:text-[10px]">
                   {activeThreatsCount}
                 </span>
               )}
@@ -193,15 +193,19 @@ export function TerminalHeader({
           </div>
         )}
 
-        {/* Right Utility Controls */}
-        <div className="order-2 flex items-center gap-1.5 md:order-3">
+        {/* Right Utility Controls (compact on <640px mobile so row 1 stays on one line) */}
+        <div className="order-2 flex shrink-0 items-center gap-1 sm:gap-1.5 md:order-3">
           {gameState && (
             <>
               <button
                 type="button"
                 onClick={handleCopyInvite}
                 title="Taklif havolasini nusxalash"
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 text-xs font-semibold text-slate-200 hover:border-amber-500/50"
+                className={`h-8 items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-2 text-xs font-semibold text-slate-200 hover:border-amber-500/50 sm:inline-flex sm:h-9 sm:px-2.5 ${
+                  typeof navigator !== 'undefined' && 'share' in navigator
+                    ? 'hidden'
+                    : 'inline-flex'
+                }`}
               >
                 {copied ? (
                   <Check className="h-3.5 w-3.5 text-emerald-400" />
@@ -217,9 +221,9 @@ export function TerminalHeader({
                   type="button"
                   onClick={handleShareInvite}
                   title="Do'stlarga yuborish"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-200 sm:hidden"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-200 sm:hidden"
                 >
-                  <Share2 className="h-4 w-4" />
+                  <Share2 className="h-3.5 w-3.5 text-amber-400" />
                 </button>
               )}
             </>
@@ -230,13 +234,13 @@ export function TerminalHeader({
               type="button"
               onClick={onToggleVoiceMode}
               title="Ovozli aloqa rejimi (Telegram/Discord uchun)"
-              className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-semibold transition-all ${
+              className={`inline-flex h-8 w-8 items-center justify-center rounded-lg border text-xs font-semibold transition-all sm:h-9 sm:w-auto sm:gap-1.5 sm:px-2.5 ${
                 voiceMode
                   ? 'border-emerald-400/70 bg-emerald-500/20 text-emerald-300'
                   : 'border-slate-700 bg-slate-800/80 text-slate-300 hover:border-emerald-500/40'
               }`}
             >
-              <Headphones className="h-4 w-4" />
+              <Headphones className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               <span className="hidden xl:inline">
                 {voiceMode ? 'Ovozli: ON' : 'Ovozli'}
               </span>
@@ -247,7 +251,9 @@ export function TerminalHeader({
             type="button"
             onClick={onToggleMute}
             title={muted ? 'Ovozni yoqish' : "Ovozni o'chirish"}
-            className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition-colors ${
+            className={`h-8 w-8 items-center justify-center rounded-lg border transition-colors sm:inline-flex sm:h-9 sm:w-9 ${
+              gameState ? 'hidden' : 'inline-flex'
+            } ${
               muted
                 ? 'border-rose-500/40 bg-rose-950/30 text-rose-300'
                 : 'border-slate-700 bg-slate-800/80 text-amber-300 hover:border-amber-500/50'
@@ -265,7 +271,7 @@ export function TerminalHeader({
               type="button"
               onClick={onInstallPwa}
               title="Ilova sifatida o'rnatish"
-              className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-lime-500/50 bg-lime-500/15 px-2.5 text-xs font-bold text-lime-300 hover:bg-lime-500/25"
+              className="hidden h-9 items-center gap-1.5 rounded-lg border border-lime-500/50 bg-lime-500/15 px-2.5 text-xs font-bold text-lime-300 hover:bg-lime-500/25 sm:inline-flex"
             >
               <Download className="h-4 w-4" />
             </button>
@@ -275,9 +281,9 @@ export function TerminalHeader({
             type="button"
             onClick={onOpenSettings}
             title="Sozlamalar (Nastroyka — Ashula va ovozlar)"
-            className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 text-xs font-bold text-slate-200 hover:border-amber-500/50 hover:text-amber-200"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-xs font-bold text-slate-200 hover:border-amber-500/50 hover:text-amber-200 sm:h-9 sm:w-auto sm:gap-1.5 sm:px-2.5"
           >
-            <Settings className="h-4 w-4 text-amber-300" />
+            <Settings className="h-3.5 w-3.5 text-amber-300 sm:h-4 sm:w-4" />
             <span className="hidden sm:inline">Sozlamalar</span>
           </button>
 
@@ -285,7 +291,9 @@ export function TerminalHeader({
             type="button"
             onClick={onOpenRules}
             title="O'yin qoidalari"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-300 hover:border-amber-500/50 hover:text-white"
+            className={`h-8 w-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-300 hover:border-amber-500/50 hover:text-white sm:inline-flex sm:h-9 sm:w-9 ${
+              gameState ? 'hidden' : 'inline-flex'
+            }`}
           >
             <HelpCircle className="h-4 w-4" />
           </button>
@@ -295,9 +303,9 @@ export function TerminalHeader({
               type="button"
               onClick={onLeaveRoom}
               title="Xonadan chiqish"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-400 hover:border-rose-500/50 hover:text-rose-300"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/80 text-slate-400 hover:border-rose-500/50 hover:text-rose-300 sm:h-9 sm:w-9"
             >
-              <LogOut className="h-4 w-4" />
+              <LogOut className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </button>
           )}
         </div>

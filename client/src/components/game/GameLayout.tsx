@@ -76,7 +76,7 @@ export function GameLayout({
   };
 
   return (
-    <main className="mx-auto flex w-full max-w-6xl flex-1 min-h-0 flex-col overflow-hidden px-3 py-3 sm:px-5 sm:py-4">
+    <main className="mx-auto flex w-full max-w-6xl flex-1 min-h-0 flex-col px-2.5 py-2 sm:px-5 sm:py-4 md:overflow-hidden">
       {errorMsg && (
         <div className="mb-2.5 shrink-0 rounded-xl border border-rose-500/55 bg-rose-950/60 px-4 py-2 text-xs font-semibold text-rose-200">
           {errorMsg}

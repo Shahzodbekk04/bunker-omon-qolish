@@ -78,9 +78,9 @@ export function RevealSpotlightStage({
   };
 
   return (
-    <div className="flex h-full min-h-0 flex-col justify-between gap-3">
+    <div className="flex h-full min-h-0 flex-col justify-between gap-2 sm:gap-3">
       {/* Top Turn Queue Strip */}
-      <div className="vault-well flex shrink-0 items-center gap-1.5 overflow-x-auto rounded-xl px-3 py-2">
+      <div className="vault-well flex shrink-0 items-center gap-1.5 overflow-x-auto rounded-xl px-2.5 py-1.5 sm:px-3 sm:py-2">
         <span className="shrink-0 font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">
           Navbat:
         </span>
@@ -160,7 +160,7 @@ export function RevealSpotlightStage({
           </div>
 
           {/* Spotlight Body */}
-          <div className="p-4 sm:p-6">
+          <div className="p-3 sm:p-6">
             {isMyTurn && !thisRoundSlot ? (
               /* Your turn to go into My Cards Locker to pick & reveal */
               <div className="vault-well flex flex-col items-center rounded-2xl p-6 text-center">

@@ -44,12 +44,12 @@ export function NarratorBanner({
     "Boshlovchi efirda: o'yin voqealarini jonli sharhlab boradi.";
 
   return (
-    <div className="shrink-0 border-b border-amber-500/20 bg-gradient-to-r from-[#0e141d]/95 via-[#131b26]/95 to-[#0e141d]/95 px-3 py-2 backdrop-blur-md sm:px-5">
-      <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2">
+    <div className="shrink-0 border-b border-amber-500/20 bg-gradient-to-r from-[#0e141d]/95 via-[#131b26]/95 to-[#0e141d]/95 px-2.5 py-1.5 backdrop-blur-md sm:px-5 sm:py-2">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-2">
         {/* Left: Radio Studio Emblem + Equalizer */}
-        <div className="flex min-w-0 flex-1 items-center gap-2.5">
+        <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-2.5">
           <div
-            className={`relative flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border transition-all ${
+            className={`relative flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border transition-all sm:h-8 sm:w-8 ${
               status.speaking
                 ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300 shadow-[0_0_16px_rgba(34,197,94,0.35)]'
                 : status.loading
@@ -57,16 +57,16 @@ export function NarratorBanner({
                   : 'border-slate-700 bg-slate-900 text-amber-400'
             }`}
           >
-            <Radio className="h-4 w-4" />
+            <Radio className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             {status.speaking && (
-              <span className="absolute -top-1 -right-1 h-2.5 w-2.5 animate-ping rounded-full bg-emerald-400" />
+              <span className="absolute -top-1 -right-1 h-2 w-2 animate-ping rounded-full bg-emerald-400 sm:h-2.5 sm:w-2.5" />
             )}
           </div>
 
           <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-2">
-              <span className="font-mono text-[10px] font-black uppercase tracking-wider text-amber-300">
-                BOSHLOVCHI • {narratorVoice === 'sardor' ? 'SARDOR' : 'MADINA'}
+            <div className="flex items-center gap-1.5 sm:gap-2">
+              <span className="font-mono text-[9px] font-black uppercase tracking-wider text-amber-300 sm:text-[10px]">
+                {narratorVoice === 'sardor' ? 'SARDOR' : 'MADINA'}
               </span>
 
               {/* Animated Equalizer Bars */}
@@ -79,28 +79,29 @@ export function NarratorBanner({
                 </div>
               )}
               {status.loading && (
-                <span className="font-mono text-[10px] text-amber-200/80">
-                  ovoz tayyorlanmoqda...
+                <span className="font-mono text-[9px] text-amber-200/80 sm:text-[10px]">
+                  tayyorlanmoqda...
                 </span>
               )}
             </div>
 
-            <p className="truncate text-xs text-slate-200 sm:whitespace-normal sm:line-clamp-1">
+            <p className="truncate text-[11px] text-slate-200 sm:whitespace-normal sm:line-clamp-1 sm:text-xs">
               {displayText}
             </p>
           </div>
         </div>
 
-        {/* Right: Voice Controls */}
-        <div className="flex shrink-0 items-center gap-1.5">
+        {/* Right: Compact Voice Controls */}
+        <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
           {(!geminiAvailable || status.needsApiKey) && (
             <button
               type="button"
               onClick={onOpenKeyModal}
-              className="inline-flex h-7 animate-pulse items-center gap-1 rounded-lg bg-amber-500 px-2.5 text-[11px] font-black text-slate-950 shadow-lg shadow-amber-500/25 hover:bg-amber-400"
+              className="inline-flex h-6 animate-pulse items-center gap-1 rounded-lg bg-amber-500 px-2 text-[10px] font-black text-slate-950 shadow-lg shadow-amber-500/25 hover:bg-amber-400 sm:h-7 sm:px-2.5 sm:text-[11px]"
             >
-              <KeyRound className="h-3.5 w-3.5" />
-              Google AI Kalit
+              <KeyRound className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+              <span className="hidden sm:inline">Google AI Kalit</span>
+              <span className="sm:hidden">Kalit</span>
             </button>
           )}
 
@@ -108,10 +109,10 @@ export function NarratorBanner({
             <button
               type="button"
               onClick={() => narratorPlayer.unlockAndRetry()}
-              className="inline-flex h-7 animate-pulse items-center gap-1 rounded-lg bg-emerald-500 px-2.5 text-[11px] font-black text-slate-950 shadow-lg shadow-emerald-500/25"
+              className="inline-flex h-6 animate-pulse items-center gap-1 rounded-lg bg-emerald-500 px-2 text-[10px] font-black text-slate-950 shadow-lg shadow-emerald-500/25 sm:h-7 sm:px-2.5 sm:text-[11px]"
             >
-              <Volume2 className="h-3.5 w-3.5" />
-              Ovozni yoqish
+              <Volume2 className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+              Yoqish
             </button>
           )}
 
@@ -120,7 +121,7 @@ export function NarratorBanner({
             <button
               type="button"
               onClick={() => onChangeVoice('sardor')}
-              className={`px-2 py-1 transition ${
+              className={`px-1.5 py-1 transition sm:px-2 ${
                 narratorVoice === 'sardor'
                   ? 'bg-amber-500 text-slate-950'
                   : 'text-slate-400 hover:text-white'
@@ -131,7 +132,7 @@ export function NarratorBanner({
             <button
               type="button"
               onClick={() => onChangeVoice('madina')}
-              className={`px-2 py-1 transition ${
+              className={`px-1.5 py-1 transition sm:px-2 ${
                 narratorVoice === 'madina'
                   ? 'bg-amber-500 text-slate-950'
                   : 'text-slate-400 hover:text-white'
@@ -141,16 +142,16 @@ export function NarratorBanner({
             </button>
           </div>
 
-          {/* Replay Current Announcement */}
+          {/* Replay Current Announcement (hidden on tiny <400px phones unless tapped in banner) */}
           {announcement?.text && narratorEnabled && (
             <button
               type="button"
               title="Boshlovchi gapini qayta eshitish"
               onClick={() => narratorPlayer.speakNow(announcement.text)}
-              className="inline-flex h-7 items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2 text-[11px] font-semibold text-slate-300 hover:border-amber-500/50 hover:text-amber-200"
+              className="hidden h-7 items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2 text-[11px] font-semibold text-slate-300 hover:border-amber-500/50 hover:text-amber-200 sm:inline-flex"
             >
               <RotateCw className="h-3 w-3" />
-              <span className="hidden sm:inline">Eshitish</span>
+              <span>Eshitish</span>
             </button>
           )}
 
@@ -163,16 +164,16 @@ export function NarratorBanner({
                 ? "Boshlovchi ovozini o'chirish"
                 : 'Boshlovchi ovozini yoqish'
             }
-            className={`inline-flex h-7 items-center gap-1 rounded-lg border px-2 text-[11px] font-bold ${
+            className={`inline-flex h-6 items-center gap-1 rounded-lg border px-1.5 text-[10px] font-bold sm:h-7 sm:px-2 sm:text-[11px] ${
               narratorEnabled
                 ? 'border-emerald-500/50 bg-emerald-500/15 text-emerald-300'
                 : 'border-rose-500/40 bg-rose-950/40 text-rose-300'
             }`}
           >
             {narratorEnabled ? (
-              <Volume2 className="h-3.5 w-3.5" />
+              <Volume2 className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
             ) : (
-              <VolumeX className="h-3.5 w-3.5" />
+              <VolumeX className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
             )}
             <span className="hidden md:inline">
               {narratorEnabled ? 'Sharh ON' : 'Sharh OFF'}
